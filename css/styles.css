@@ -1544,67 +1544,174 @@ header.scrolled .hamburger span { background: var(--accent); }
     box-shadow: 0 16px 30px rgba(6,57,112,0.28);
 }
 
-/* Partners carousel */
-.partners-section {
-    margin-top: 5rem;
-    padding-top: 4rem;
-    border-top: none; /* remove section divider */
+/* ─── CLIENTES (después del hero) ─── */
+#clientes {
+    position: relative;
+    background: #fff;
+    padding: 4.5rem 0 4rem;
+    margin-bottom: 3rem;
+    border-bottom: 1px solid rgba(6,57,112,0.06);
+    overflow: hidden;
 }
 
-.partners-section h3 {
-    font-size: 1.6rem;
+#clientes::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 50%;
+    width: min(220px, 40%);
+    height: 3px;
+    transform: translateX(-50%);
+    background: linear-gradient(90deg, transparent, var(--accent-yellow), transparent);
+}
+
+.clientes-inner {
+    max-width: 1280px;
+    margin: 0 auto;
+}
+
+.clientes-header {
+    text-align: center;
+    max-width: 640px;
+    margin: 0 auto 2.75rem;
+    padding: 0 1.5rem;
+}
+
+.clientes-eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.75rem;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-bottom: 0.9rem;
+}
+
+.clientes-eyebrow::before,
+.clientes-eyebrow::after {
+    content: '';
+    width: 22px;
+    height: 2px;
+    border-radius: 2px;
+    background: var(--accent-yellow);
+}
+
+.clientes-header h2 {
+    font-size: clamp(1.55rem, 3.2vw, 2.25rem);
+    line-height: 1.2;
     font-weight: 700;
     color: var(--accent);
-    text-align: center;
-    margin-bottom: 2.5rem;
+    margin-bottom: 0.85rem;
+    text-wrap: balance;
 }
 
-.logos-slider { width: 100%; overflow: hidden; }
-.logos-track {
+.clientes-header p {
+    font-size: 1rem;
+    line-height: 1.65;
+    color: var(--text-muted);
+    text-wrap: pretty;
+}
+
+.clientes-marquee {
     display: flex;
-    width: calc(200px * 20 + 40px * 19); /* Ancho exacto para loop */
-    animation: scroll 40s linear infinite;
-    gap: 40px;
+    flex-direction: column;
+    gap: 1rem;
+    -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 12%, #000 88%, transparent 100%);
+            mask-image: linear-gradient(90deg, transparent 0, #000 12%, #000 88%, transparent 100%);
+}
+
+.clientes-track {
+    display: flex;
+    width: max-content;
+    list-style: none;
+    animation: clientes-scroll 60s linear infinite;
+}
+
+.clientes-track--reverse {
+    animation-direction: reverse;
+    animation-duration: 70s;
+}
+
+.clientes-marquee:hover .clientes-track {
+    animation-play-state: paused;
+}
+
+/* margen derecho (no gap) para que el -50% del loop cuadre exacto */
+.client-logo {
+    flex: none;
+    display: flex;
     align-items: center;
+    justify-content: center;
+    min-width: 190px;
+    height: 92px;
+    padding: 0 1.75rem;
+    margin-right: 1rem;
+    background: var(--secondary);
+    border: 1px solid rgba(6,57,112,0.07);
+    border-radius: var(--radius-lg);
+    transition: background-color 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease, transform 0.3s ease;
 }
-.logos-track img {
-    height: 60px;
+
+.client-logo img {
+    display: block;
+    flex: none;
     object-fit: contain;
-    flex-shrink: 0;
+    filter: grayscale(1) contrast(1.05);
+    opacity: 0.55;
+    transition: filter 0.3s ease, opacity 0.3s ease;
 }
 
-/* Clases individuales para cada partner */
-.partner-alsea { height: 90px !important; }
-.partner-bardahl { height: 90px !important; }
-.partner-burgerking { height: 55px !important; }
-.partner-cantia { height: 45px !important; }
-.partner-chilis { height: 50px !important; }
-.partner-corazondebarro { height: 90px !important; }
-.partner-dominos { height: 100px !important; }
-.partner-elpalaciodehierro { height: 45px !important; }
-.partner-lumen { height: 105px !important; }
-.partner-macstore { height: 110px !important; }
-.partner-mercedesbenz { height: 40px !important; }
-.partner-mundojoven { height: 120px !important; }
-.partner-officedepot { height: 100px !important; }
-.partner-balenciaga { height: 18px !important; }
-.partner-bottega { height: 15px !important; }
-.partner-pfchang { height: 110px !important; }
-.partner-puma { height: 65px !important; }
-.partner-soriana { height: 110px !important; }
-.partner-starbucks { height: 100px !important; }
-.partner-vips { height: 110px !important; }
-
-.logos-track img {
-    filter: grayscale(1);
-    opacity: 0.5;
-    transition: opacity 0.3s, filter 0.3s;
+.client-logo:hover {
+    background: #fff;
+    border-color: rgba(6,57,112,0.12);
+    box-shadow: 0 10px 28px rgba(6,57,112,0.10);
+    transform: translateY(-2px);
 }
-.logos-track img:hover { filter: grayscale(0); opacity: 1; }
 
-@keyframes scroll {
-    0% { transform: translateX(0); }
-    100% { transform: translateX(calc(-200px * 20 - 40px * 19)); } /* Mover exactamente una tanda completa */
+.client-logo:hover img {
+    filter: none;
+    opacity: 1;
+}
+
+@keyframes clientes-scroll {
+    from { transform: translateX(0); }
+    to   { transform: translateX(-50%); }
+}
+
+@media (max-width: 640px) {
+    #clientes { padding: 3.25rem 0 2.75rem; margin-bottom: 2rem; }
+    .clientes-header { margin-bottom: 2rem; }
+    .clientes-header p { font-size: 0.95rem; }
+    .clientes-marquee { gap: 0.75rem; }
+    .client-logo {
+        min-width: 140px;
+        height: 72px;
+        padding: 0 1.1rem;
+        margin-right: 0.75rem;
+        border-radius: var(--radius-md);
+    }
+    .client-logo img { transform: scale(0.8); }
+    .clientes-track { animation-duration: 45s; }
+    .clientes-track--reverse { animation-duration: 52s; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .clientes-marquee {
+        -webkit-mask-image: none;
+                mask-image: none;
+        padding: 0 1.5rem;
+    }
+    .clientes-track,
+    .clientes-track--reverse {
+        animation: none;
+        width: auto;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 0.75rem;
+    }
+    .client-logo { margin-right: 0; }
+    .client-logo[aria-hidden="true"] { display: none; }
 }
 
 /* ─── WHY US (valor proposition) ─── */
