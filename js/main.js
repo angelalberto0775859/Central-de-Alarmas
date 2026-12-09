@@ -1117,15 +1117,49 @@ document.addEventListener('keydown', function(e) {
     }
 });
 
-// ─── AOS INITIALIZATION ───
-// Inicializar AOS con configuración para repetir animaciones
-if (window.AOS) {
-    AOS.init({
-        duration: 800,
-        once: false, // Importante: false para que las animaciones se repitan
-        offset: 100,
-        easing: 'ease-in-out'
+// ─── ANIMACIONES AL HACER SCROLL ───
+// Se usan los estilos de AOS, pero en lugar de AOS.init (que calcula las
+// posiciones una sola vez y se desfasa cuando la pagina cambia de alto por
+// content-visibility, imagenes diferidas, etc.) se usa IntersectionObserver,
+// que revisa en vivo que elementos estan en pantalla.
+function initScrollAnimations() {
+    const elements = document.querySelectorAll('[data-aos]');
+    if (!elements.length) return;
+
+    document.body.setAttribute('data-aos-duration', '800');
+    document.body.setAttribute('data-aos-easing', 'ease-in-out');
+    document.body.setAttribute('data-aos-delay', '0');
+
+    const showAll = () => elements.forEach((el) => el.classList.add('aos-init', 'aos-animate'));
+    const reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (!('IntersectionObserver' in window) || reduceMotion) {
+        showAll();
+        return;
+    }
+
+    const observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+            const el = entry.target;
+            if (entry.isIntersecting) {
+                el.classList.add('aos-animate');
+            } else if (entry.boundingClientRect.top > 0) {
+                // Solo se reinicia si el elemento quedo por debajo de la
+                // pantalla (al subir), para que se vuelva a animar al bajar.
+                el.classList.remove('aos-animate');
+            }
+        });
+    }, { rootMargin: '0px 0px -8% 0px', threshold: 0 });
+
+    elements.forEach((el) => {
+        el.classList.add('aos-init');
+        observer.observe(el);
     });
+}
+
+if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', initScrollAnimations);
+} else {
+    initScrollAnimations();
 }
 
 const header = document.getElementById('main-header');
@@ -1193,13 +1227,8 @@ function scheduleNonCriticalResources() {
     }
 }
 
-// Refrescar AOS cuando se carga la página y aplicar carga diferida de imágenes
+// Carga diferida de imágenes y recursos no críticos
 document.addEventListener('DOMContentLoaded', function() {
-    if (window.AOS) {
-        AOS.refresh();
-        setTimeout(() => AOS.refresh(), 100);
-    }
-
     document.querySelectorAll('img').forEach(img => {
         if (!img.hasAttribute('loading')) {
             img.setAttribute('loading', 'lazy');
