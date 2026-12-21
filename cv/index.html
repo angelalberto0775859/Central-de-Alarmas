@@ -115,9 +115,9 @@
             background: rgba(255,255,255,.14); border: 1px solid rgba(255,255,255,.14); border-radius: var(--r-md); overflow: hidden;
         }
         .stat { background: rgba(6,20,50,.55); padding: 1.2rem 1.25rem; backdrop-filter: blur(6px); }
-        .stat b { display: block; font-family: var(--head); font-size: clamp(1.6rem, 4vw, 2.3rem); font-weight: 800; color: #fff; line-height: 1.1; }
+        .stat b { display: block; font-family: var(--head); font-size: clamp(2.2rem, min(7vw, 7vh), 3.4rem); font-weight: 800; color: #fff; line-height: 1.1; }
         .stat b span { color: var(--yellow); }
-        .stat small { color: rgba(255,255,255,.72); font-size: .85rem; }
+        .stat small { color: rgba(255,255,255,.8); font-size: clamp(.8rem, 1.6vw, .95rem); }
 
         /* ───────── Sections ───────── */
         section.block { padding: clamp(3.5rem, 8vw, 6rem) 0; }
@@ -202,24 +202,24 @@
         .cov-note b { color: var(--yellow); }
 
         /* ───────── Servicios ───────── */
-        .svc-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; }
+        .svc-grid { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 1rem; }
+        #vaGrid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
         .svc {
-            position: relative; overflow: hidden; border-radius: var(--r-md); border: 0; padding: 0; text-align: left;
-            aspect-ratio: 4 / 3.2; background: var(--navy-900); color: #fff; isolation: isolate;
+            display: flex; flex-direction: column; overflow: hidden; text-align: left; padding: 0;
+            background: #fff; color: var(--ink); border: 1px solid var(--line); border-radius: var(--r-md);
+            transition: border-color .25s, box-shadow .25s, transform .25s;
         }
-        .svc img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: -2; transition: transform .6s ease; }
-        .svc::after { content: ''; position: absolute; inset: 0; z-index: -1; background: linear-gradient(180deg, rgba(6,20,50,0) 30%, rgba(6,20,50,.92) 100%); }
-        .svc-body { position: absolute; left: 0; right: 0; bottom: 0; padding: 1.1rem 1.2rem; }
-        .svc-tag { display: inline-block; font-size: .7rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--navy-900); background: var(--yellow); border-radius: 5px; padding: .15rem .45rem; margin-bottom: .5rem; }
-        .svc h3 { font-size: 1.15rem; font-weight: 700; }
-        .svc p { font-size: .85rem; color: rgba(255,255,255,.8); margin-top: .3rem; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
-        .svc .more { position: absolute; top: .9rem; right: .9rem; width: 34px; height: 34px; border-radius: 50%; background: rgba(255,255,255,.16); backdrop-filter: blur(6px); display: grid; place-items: center; transition: background .25s, transform .25s; }
-        .svc .more svg { width: 16px; height: 16px; }
-        .svc:hover img { transform: scale(1.06); }
-        .svc:hover .more { background: var(--yellow); color: var(--navy-900); transform: rotate(90deg); }
-        .svc.wide { grid-column: span 2; aspect-ratio: auto; min-height: 260px; }
-        .svc-sub { margin: 2.5rem 0 1rem; font-size: 1.15rem; font-weight: 700; display: flex; align-items: center; gap: .6rem; }
-        .svc-sub::after { content: ''; flex: 1; height: 1px; background: var(--line); }
+        .svc:hover { border-color: #cfd8e3; box-shadow: var(--shadow); transform: translateY(-3px); }
+        .svc-media { position: relative; flex: none; height: clamp(96px, calc((var(--screen) - 470px) / 2), 170px); overflow: hidden; background: var(--sky); }
+        .svc-media img { width: 100%; height: 100%; object-fit: cover; transition: transform .6s ease; }
+        .svc:hover .svc-media img { transform: scale(1.05); }
+        .svc-tag { position: absolute; left: .7rem; top: .7rem; font-size: .7rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--navy-900); background: var(--yellow); border-radius: 5px; padding: .15rem .45rem; }
+        .svc-body { display: flex; flex-direction: column; gap: .4rem; flex: 1; padding: .95rem 1rem 1rem; }
+        .svc h3 { font-size: 1.05rem; font-weight: 800; color: var(--navy-900); }
+        .svc p { font-size: .9rem; line-height: 1.5; color: #3d4a5c; }
+        .svc .more { margin-top: auto; padding-top: .35rem; display: inline-flex; align-items: center; gap: .3rem; font-family: var(--head); font-size: .85rem; font-weight: 700; color: var(--navy); }
+        .svc .more svg { width: 14px; height: 14px; transition: transform .25s; }
+        .svc:hover .more svg { transform: translateX(3px); }
 
         /* Sheet / modal */
         dialog.sheet {
@@ -287,6 +287,7 @@
         .c-item .ic svg { width: 19px; height: 19px; }
         .c-item small { display: block; font-size: .75rem; color: rgba(255,255,255,.6); }
         .c-item span { font-weight: 600; font-size: .95rem; overflow-wrap: anywhere; }
+        .c-item span.num { font-family: var(--head); font-size: clamp(1.25rem, 3vw, 1.5rem); font-weight: 800; letter-spacing: .01em; color: #fff; }
         .c-item > div { min-width: 0; }
         .socials { display: flex; gap: .5rem; margin-top: .4rem; }
         .socials a { width: 40px; height: 40px; border-radius: 12px; display: grid; place-items: center; background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.12); transition: background .2s, color .2s; }
@@ -318,7 +319,6 @@
             .cov, .contact, .sec-panel { grid-template-columns: minmax(0, 1fr); }
             .sec-media { min-height: 220px; }
             .stats { grid-template-columns: repeat(2, 1fr); }
-            .svc-grid { grid-template-columns: repeat(2, 1fr); }
         }
         @media (max-width: 640px) {
             :root { --wrap: calc(100% - 2rem); }
@@ -330,10 +330,6 @@
             .logo-grid { grid-template-columns: repeat(2, 1fr); gap: .6rem; }
             .logo-card { height: 80px; }
             .logo-card img { filter: none; opacity: 1; max-height: 40px; }
-            .svc-grid { grid-template-columns: 1fr; }
-            .svc.wide { grid-column: auto; aspect-ratio: 16 / 10; min-height: 0; }
-            .svc { aspect-ratio: 16 / 10; }
-            .svc p { -webkit-line-clamp: 1; }
             .branch { grid-template-columns: auto 1fr; }
             .branch .go { grid-column: 2; }
             .mbar { display: flex; }
@@ -346,6 +342,121 @@
             *, *::before, *::after { animation: none !important; transition: none !important; }
             html { scroll-behavior: auto; }
             .rv { opacity: 1; transform: none; }
+        }
+
+        /* ───────── Ajuste a pantalla: cada sección ocupa el alto del dispositivo ───────── */
+        :root { --top-h: 64px; --screen: calc(100vh - var(--top-h)); }
+        @supports (height: 100svh) { :root { --screen: calc(100svh - var(--top-h)); } }
+        .hero, section.block {
+            min-height: var(--screen); display: flex; flex-direction: column; justify-content: center;
+            padding-block: clamp(1.75rem, 5vh, 4.5rem);
+        }
+        .hero { padding-block: clamp(2rem, 6vh, 5rem); }
+        .hero h1 { font-size: clamp(2rem, min(6vw, 7.5vh), 4rem); margin: clamp(.6rem, 2vh, 1.1rem) 0 clamp(.6rem, 1.6vh, 1rem); }
+        .hero-cta { margin-top: clamp(1.1rem, 3.5vh, 2rem); }
+        .stats { margin-top: clamp(1.5rem, 5vh, 4rem); }
+        .stat { padding: clamp(.8rem, 2vh, 1.2rem) 1.25rem; }
+        .head { margin-bottom: clamp(1rem, 3.5vh, 2.75rem); }
+        .head h2 { font-size: clamp(1.6rem, min(4vw, 5vh), 2.6rem); max-width: 24ch; }
+        .logo-card { height: clamp(56px, 8.5vh, 84px); }
+        #clientes .logo-grid { grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); margin-top: clamp(.9rem, 2.5vh, 1.5rem); }
+        .branches { gap: clamp(.4rem, 1vh, .6rem); }
+        .branch { padding: clamp(.6rem, 1.6vh, 1rem) 1.15rem; }
+        .map img { max-height: calc(var(--screen) - 220px); margin-inline: auto; width: auto; }
+        .svc-tabs { margin-bottom: clamp(.8rem, 2.5vh, 1.25rem); }
+        #servicios .head p { max-width: 34ch; }
+        .svc-grid[hidden] { display: none; }
+        #vaGrid .svc-media { height: clamp(140px, calc(var(--screen) - 430px), 300px); }
+        .svc-bar { display: flex; align-items: center; justify-content: space-between; gap: 1rem; margin-bottom: clamp(.8rem, 2.5vh, 1.25rem); }
+        .svc-bar .svc-tabs { margin-bottom: 0; }
+        .svc-arrows { display: flex; gap: .5rem; flex: none; }
+        .svc-arrows button { width: 44px; height: 44px; border-radius: 50%; border: 1px solid var(--line); background: #fff; color: var(--navy); display: grid; place-items: center; transition: background .2s, color .2s, opacity .2s; }
+        .svc-arrows button:hover:not(:disabled) { background: var(--navy); color: #fff; border-color: var(--navy); }
+        .svc-arrows button:disabled { opacity: .35; cursor: default; }
+        .svc-arrows svg { width: 18px; height: 18px; }
+        .svc-arrows .prev svg { transform: rotate(180deg); }
+        #svcGrid.svc-rail {
+            grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: calc((100% - 3rem) / 4);
+            overflow-x: auto; scroll-snap-type: x mandatory; scroll-behavior: smooth; scrollbar-width: none; padding-bottom: .4rem;
+        }
+        #svcGrid.svc-rail::-webkit-scrollbar { display: none; }
+        #svcGrid.svc-rail > .svc { scroll-snap-align: start; }
+        #svcGrid.svc-rail .svc-media { height: clamp(150px, calc(var(--screen) - 470px), 300px); }
+        @media (max-width: 980px) { .svc-arrows { display: none; } }
+        .sec-media { min-height: clamp(220px, calc(var(--screen) - 300px), 420px); }
+        .swipe-hint { display: none; }
+        section.screen { min-height: var(--screen); display: flex; flex-direction: column; justify-content: center; padding-block: clamp(1.25rem, 4vh, 3rem); }
+        section.screen > .contact { width: 100%; }
+
+        @media (min-width: 981px) and (max-height: 760px) {
+            .head p { font-size: .92rem; }
+            .branch p { font-size: .8rem; }
+        }
+        @media (max-width: 980px) {
+            .rail {
+                display: grid; grid-auto-flow: column; overflow-x: auto; overscroll-behavior-x: contain;
+                scroll-snap-type: x mandatory; scrollbar-width: none; -webkit-overflow-scrolling: touch;
+                --gut: 1.25rem; margin-inline: calc(var(--gut) * -1); padding: 0 var(--gut) .25rem; scroll-padding-inline: var(--gut);
+            }
+            .rail::-webkit-scrollbar { display: none; }
+            .rail > * { scroll-snap-align: start; }
+            .swipe-hint { display: flex; align-items: center; justify-content: flex-end; gap: .35rem; font-size: .75rem; font-weight: 600; color: var(--muted); margin-top: .55rem; }
+            .swipe-hint svg { width: 14px; height: 14px; }
+            #clientes .logo-grid.rail { grid-template-columns: none; grid-template-rows: repeat(3, clamp(60px, 9vh, 84px)); grid-auto-columns: calc((100% - 2.4rem) / 4.4); gap: .6rem; }
+            #clientes .logo-grid.rail .logo-card { height: auto; }
+            .svc-grid.rail { grid-template-columns: none; grid-auto-rows: auto; grid-auto-columns: 46%; gap: .9rem; }
+            .svc-grid.rail .svc-media { height: clamp(140px, calc(var(--screen) - 520px), 300px); }
+            #vaGrid.rail { grid-template-columns: none; }
+            #svcGrid.svc-rail { grid-auto-columns: 46%; gap: .9rem; }
+            #svcGrid.svc-rail .svc-media, #vaGrid.rail .svc-media { height: clamp(140px, calc(var(--screen) - 520px), 300px); }
+            .branches.rail { grid-auto-columns: 48%; gap: .7rem; }
+            .branches.rail .branch { grid-template-columns: auto 1fr; align-content: start; }
+            .branches.rail .branch .go { display: inline; grid-column: 2; }
+            .map img { max-height: 40vh; }
+            .contact { grid-template-columns: minmax(0, 1fr); }
+        }
+        @media (max-width: 640px) {
+            :root { --top-h: 64px; }
+            .head { gap: .5rem; }
+            .rail { --gut: 1rem; }
+            .head p { font-size: .9rem; }
+            #clientes .logo-grid.rail { grid-template-rows: repeat(3, clamp(56px, 8.5svh, 76px)); grid-auto-columns: calc((100% - 1.2rem) / 2.3); }
+            .svc-grid.rail { grid-auto-columns: 84%; gap: .75rem; }
+            .svc-grid.rail .svc-media { height: clamp(120px, calc(var(--screen) - 470px), 240px); }
+            #svcGrid.svc-rail { grid-auto-columns: 84%; gap: .75rem; }
+            #svcGrid.svc-rail .svc-media, #vaGrid.rail .svc-media { height: clamp(120px, calc(var(--screen) - 470px), 240px); }
+            .branches.rail { grid-auto-columns: 86%; gap: .6rem; }
+            .map img { max-height: 30svh; }
+            .cov { gap: 1rem; }
+            .cov-note { font-size: .82rem; padding: .7rem .9rem; }
+            .sec-media { min-height: clamp(110px, 18svh, 180px); }
+            .sec-info { gap: .8rem; padding: 1.1rem 1.1rem 1.3rem; }
+            .sec-info > p { font-size: .9rem; }
+            .sec-logos { padding-top: .7rem; gap: .5rem 1rem; }
+            .sec-logos img { height: 24px; }
+            #sectores .head p { display: none; }
+            .contact { gap: 1.25rem; }
+            .contact .hero-cta { display: none; }
+            .c-list { gap: .5rem; }
+            .c-item { padding: .65rem .85rem; }
+            .hero-cta .btn { padding-block: .75rem; }
+        }
+        @media (max-width: 640px) {
+            .hero .btn-ghost { display: none; }
+            #cobertura .head p { display: none; }
+            .sec-info > p { display: -webkit-box; -webkit-line-clamp: 4; -webkit-box-orient: vertical; overflow: hidden; }
+        }
+        @media (max-width: 640px) and (max-height: 820px) {
+            .sec-logos { display: none; }
+            .sec-media { min-height: clamp(100px, 14svh, 140px); }
+            .map img { max-height: 24svh; }
+            .stats { margin-top: 1.25rem; }
+            .contact .lead { display: none; }
+            .contact h2 { margin-bottom: 0; }
+        }
+        @media (max-width: 640px) and (max-height: 700px) {
+            .hero-lead { font-size: .92rem; }
+            .stat small { font-size: .75rem; }
         }
     </style>
 </head>
@@ -415,6 +526,7 @@
                 </div>
                 <div class="chips rv" role="group" aria-label="Filtrar clientes por sector" id="clientFilter"></div>
                 <div class="logo-grid" id="logoGrid"></div>
+                <p class="swipe-hint" aria-hidden="true">Desliza para ver más <svg><use href="#i-arrow"/></svg></p>
             </div>
         </section>
 
@@ -436,6 +548,7 @@
                     </div>
                     <div class="rv">
                         <div class="branches" id="branches"></div>
+                        <p class="swipe-hint" aria-hidden="true">Desliza para ver las 5 sucursales <svg><use href="#i-arrow"/></svg></p>
                         <div class="cov-note"><svg width="22" height="22" style="flex:none;color:var(--yellow)"><use href="#i-clock"/></svg><span>Central de monitoreo <b>24/7, los 365 días</b>, para clientes en toda la República.</span></div>
                     </div>
                 </div>
@@ -452,9 +565,19 @@
                     </div>
                     <p>Toca cualquier servicio para ver qué incluye y solicitar información.</p>
                 </div>
-                <div class="svc-grid" id="svcGrid"></div>
-                <h3 class="svc-sub rv">Valor agregado</h3>
-                <div class="svc-grid" id="vaGrid"></div>
+                <div class="svc-bar rv">
+                <div class="chips svc-tabs" role="tablist" aria-label="Tipo de servicio" id="svcTabs">
+                    <button class="chip" role="tab" aria-selected="true" aria-controls="svcGrid" data-g="svcGrid">Servicios<span class="n">10</span></button>
+                    <button class="chip" role="tab" aria-selected="false" aria-controls="vaGrid" data-g="vaGrid">Valor agregado<span class="n">4</span></button>
+                </div>
+                <div class="svc-arrows" id="svcArrows">
+                    <button class="prev" aria-label="Servicios anteriores"><svg><use href="#i-arrow"/></svg></button>
+                    <button class="next" aria-label="Más servicios"><svg><use href="#i-arrow"/></svg></button>
+                </div>
+                </div>
+                <div class="svc-grid" id="svcGrid" role="tabpanel"></div>
+                <div class="svc-grid" id="vaGrid" role="tabpanel" hidden></div>
+                <p class="swipe-hint" aria-hidden="true">Desliza para ver más <svg><use href="#i-arrow"/></svg></p>
             </div>
         </section>
 
@@ -489,7 +612,7 @@
         </section>
 
         <!-- ───────── Contacto ───────── -->
-        <section class="wrap" id="contacto" style="padding-bottom:2rem">
+        <section class="wrap screen" id="contacto">
             <div class="contact rv">
                 <div style="position:relative">
                     <span class="eyebrow">Contacto</span>
@@ -501,8 +624,8 @@
                     </div>
                 </div>
                 <div class="c-list">
-                    <a class="c-item" data-wa href="#" target="_blank" rel="noopener"><span class="ic"><svg><use href="#i-wa"/></svg></span><div><small>WhatsApp</small><span>55 3253 4159</span></div></a>
-                    <a class="c-item" href="tel:+525551340800"><span class="ic"><svg><use href="#i-phone"/></svg></span><div><small>Teléfono</small><span>55 5134 0800</span></div></a>
+                    <a class="c-item" data-wa href="#" target="_blank" rel="noopener"><span class="ic"><svg><use href="#i-wa"/></svg></span><div><small>WhatsApp</small><span class="num">55 3253 4159</span></div></a>
+                    <a class="c-item" href="tel:+525551340800"><span class="ic"><svg><use href="#i-phone"/></svg></span><div><small>Teléfono</small><span class="num">55 5134 0800</span></div></a>
                     <a class="c-item" href="mailto:ventas@centraldealarmas.com.mx?subject=Solicitud%20de%20informaci%C3%B3n%20(CV%20corporativo)"><span class="ic"><svg><use href="#i-mail"/></svg></span><div><small>Correo</small><span>ventas@<wbr>centraldealarmas.com.mx</span></div></a>
                     <div class="c-item"><span class="ic"><svg><use href="#i-clock"/></svg></span><div><small>Horario</small><span>Lunes a viernes · 8:00 a 18:00</span></div></div>
                     <div class="socials" aria-label="Redes sociales">
@@ -585,6 +708,7 @@
             var b = e.target.closest('.chip'); if (!b) return;
             filter.querySelectorAll('.chip').forEach(function (x) { x.setAttribute('aria-pressed', x === b); });
             var f = b.dataset.f;
+            grid.scrollLeft = 0;
             grid.querySelectorAll('.logo-card').forEach(function (card) {
                 var show = f === 'all' || card.dataset.s === f;
                 card.classList.toggle('out', !show);
@@ -610,9 +734,27 @@
                 '<div><h3>' + b.name + (b.tag ? ' <small style="font-size:.7rem;color:var(--navy);background:var(--sky);padding:.1rem .45rem;border-radius:5px;margin-left:.3rem">' + b.tag + '</small>' : '') + '</h3><p>' + b.addr + '</p></div>' +
                 '<a class="go" href="https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(b.q) + '" target="_blank" rel="noopener">Cómo llegar →</a></div>');
         });
-        function selectBranch(id) {
+        var mqMobile = window.matchMedia('(max-width: 980px)');
+        function selectBranch(id, fromScroll) {
             document.querySelectorAll('[data-b]').forEach(function (el) { el.classList.toggle('active', el.dataset.b === id); });
+            if (!fromScroll && mqMobile.matches) {
+                var card = list.querySelector('.branch[data-b="' + id + '"]');
+                if (card) list.scrollTo({ left: card.offsetLeft - list.offsetLeft - 16, behavior: 'smooth' });
+            }
         }
+        var brTimer;
+        list.addEventListener('scroll', function () {
+            if (!mqMobile.matches) return;
+            clearTimeout(brTimer);
+            brTimer = setTimeout(function () {
+                var best = null, bestD = 1e9, x = list.scrollLeft;
+                list.querySelectorAll('.branch').forEach(function (c) {
+                    var d = Math.abs(c.offsetLeft - list.offsetLeft - 16 - x);
+                    if (d < bestD) { bestD = d; best = c; }
+                });
+                if (best && !best.classList.contains('active')) selectBranch(best.dataset.b, true);
+            }, 120);
+        }, { passive: true });
         document.getElementById('cobertura').addEventListener('click', function (e) {
             if (e.target.closest('.go')) return;
             var el = e.target.closest('[data-b]'); if (el) selectBranch(el.dataset.b);
@@ -621,12 +763,21 @@
             var el = e.target.closest('.branch');
             if (el && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); selectBranch(el.dataset.b); }
         });
-        selectBranch('cdmx');
+        selectBranch('cdmx', true);
+
+        /* Carruseles en celular */
+        function setRails() {
+            ['logoGrid', 'branches', 'svcGrid', 'vaGrid'].forEach(function (id) {
+                document.getElementById(id).classList.toggle('rail', mqMobile.matches);
+            });
+        }
+        setRails();
+        if (mqMobile.addEventListener) mqMobile.addEventListener('change', setRails); else mqMobile.addListener(setRails);
 
         /* ───── Servicios ───── */
         var S = I + 'Servicios/';
         var SERVICES = [
-            { t: 'Monitoreo 24/7', tag: 'Núcleo', img: 'Monitoreo.jpg', wide: true, d: 'Personal especializado vigila tus sistemas las 24 horas, valida cada evento y activa el protocolo acordado.', l: ['Central de monitoreo propia', 'Compatible con Ajax, Alarm.com, Total Connect 2.0 y Connect Alarm', 'Reportes de aperturas, cierres y eventos'] },
+            { t: 'Monitoreo 24/7', tag: 'Núcleo', img: 'Monitoreo.jpg', d: 'Personal especializado vigila tus sistemas las 24 horas, valida cada evento y activa el protocolo acordado.', l: ['Central de monitoreo propia', 'Compatible con Ajax, Alarm.com, Total Connect 2.0 y Connect Alarm', 'Reportes de aperturas, cierres y eventos'] },
             { t: 'Videovigilancia', img: 'Videovigilancia.jpg', d: 'Cámaras de alta definición con grabación continua y visualización remota.', l: ['Grabación continua', 'Acceso remoto desde el celular', 'Diseño de cobertura por zona'] },
             { t: 'Sistema de intrusión', img: 'Intrusi%C3%B3n.jpg', d: 'Detección temprana de accesos no autorizados con alerta inmediata a la central.', l: ['Sensores perimetrales e interiores', 'Alerta inmediata a la central', 'Botones de pánico'] },
             { t: 'Control de acceso', img: 'ControlDeAcceso.jpg', d: 'Gestiona quién entra, a dónde y a qué hora en tus instalaciones.', l: ['Tarjetas, biométricos o códigos', 'Bitácora de accesos', 'Administración por áreas y horarios'] },
@@ -635,7 +786,7 @@
             { t: 'Niebla de seguridad', img: 'Niebla.webp', d: 'Genera niebla densa en segundos para impedir que el intruso vea y se lleve tus bienes.', l: ['Activación en segundos', 'Ideal para tiendas y bodegas', 'No daña mercancía ni personas'] },
             { t: 'Alertamiento sísmico', img: 'Sismos.png', d: 'Alerta temprana ante sismos para proteger a las personas y tu operación.', l: ['Alerta oficial temprana', 'Señal audible en todo el inmueble', 'Apoyo a protocolos de protección civil'] },
             { t: 'Rastreo GPS', img: 'RastreoGPS.jpg', d: 'Localización en tiempo real de vehículos y activos móviles.', l: ['Ubicación en tiempo real', 'Historial de recorridos', 'Alertas por zona'] },
-            { t: 'Antenas y comunicación', img: 'Antenas.jpg', wide: true, d: 'Comunicación inalámbrica de respaldo para que tus señales siempre lleguen a la central.', l: ['Respaldo ante cortes de línea', 'Transmisión en tiempo real', 'Mayor confiabilidad'] }
+            { t: 'Antenas y comunicación', img: 'Antenas.jpg', d: 'Comunicación inalámbrica de respaldo para que tus señales siempre lleguen a la central.', l: ['Respaldo ante cortes de línea', 'Transmisión en tiempo real', 'Mayor confiabilidad'] }
         ];
         var VA = [
             { t: 'Acceso web corporativo', img: 'ValorAgregado/AccesoWeb.jpg', d: 'Plataforma para consultar y gestionar tus sistemas desde cualquier dispositivo.', l: ['Consulta de eventos', 'Todas tus sucursales en un lugar', 'Desde cualquier dispositivo'] },
@@ -644,10 +795,9 @@
             { t: 'Mantenimiento preventivo', img: 'ValorAgregado/MantenimientoPreventivo.jpg', d: 'Programas periódicos para que tus sistemas funcionen siempre al 100%.', l: ['Visitas programadas', 'Pruebas de funcionamiento', 'Menos fallas y falsas alarmas'] }
         ];
         function svcCard(s, i, group) {
-            return '<button class="svc rv' + (s.wide ? ' wide' : '') + '" data-g="' + group + '" data-i="' + i + '" aria-haspopup="dialog">' +
-                '<img src="' + S + s.img + '" alt="" loading="lazy" decoding="async">' +
-                '<span class="more"><svg><use href="#i-plus"/></svg></span>' +
-                '<span class="svc-body">' + (s.tag ? '<span class="svc-tag">' + s.tag + '</span>' : '') + '<h3>' + s.t + '</h3><p>' + s.d + '</p></span></button>';
+            return '<button class="svc rv" data-g="' + group + '" data-i="' + i + '" aria-haspopup="dialog">' +
+                '<span class="svc-media"><img src="' + S + s.img + '" alt="" loading="lazy" decoding="async">' + (s.tag ? '<span class="svc-tag">' + s.tag + '</span>' : '') + '</span>' +
+                '<span class="svc-body"><h3>' + s.t + '</h3><p>' + s.d + '</p><span class="more">Ver detalle <svg><use href="#i-arrow"/></svg></span></span></button>';
         }
         document.getElementById('svcGrid').innerHTML = SERVICES.map(function (s, i) { return svcCard(s, i, 's'); }).join('');
         document.getElementById('vaGrid').innerHTML = VA.map(function (s, i) { return svcCard(s, i, 'v'); }).join('');
@@ -666,6 +816,30 @@
             if (sheet.showModal) sheet.showModal(); else sheet.setAttribute('open', '');
         });
         document.getElementById('sheetX').addEventListener('click', function () { sheet.close(); });
+        var svcGrid = document.getElementById('svcGrid'), arrows = document.getElementById('svcArrows');
+        svcGrid.classList.add('svc-rail');
+        function updArrows() {
+            var max = svcGrid.scrollWidth - svcGrid.clientWidth - 2;
+            arrows.querySelector('.prev').disabled = svcGrid.scrollLeft <= 2;
+            arrows.querySelector('.next').disabled = svcGrid.scrollLeft >= max;
+        }
+        arrows.addEventListener('click', function (e) {
+            var b = e.target.closest('button'); if (!b) return;
+            var card = svcGrid.querySelector('.svc'), step = card ? card.offsetWidth + 16 : 300;
+            svcGrid.scrollBy({ left: b.classList.contains('next') ? step * 2 : -step * 2 });
+        });
+        svcGrid.addEventListener('scroll', function () { requestAnimationFrame(updArrows); }, { passive: true });
+        window.addEventListener('resize', updArrows); updArrows();
+        var svcTabs = document.getElementById('svcTabs');
+        svcTabs.addEventListener('click', function (e) {
+            var t = e.target.closest('.chip'); if (!t) return;
+            svcTabs.querySelectorAll('.chip').forEach(function (c) {
+                var on = c === t; c.setAttribute('aria-selected', on);
+                var g = document.getElementById(c.dataset.g); g.hidden = !on;
+                arrows.style.visibility = (c.dataset.g === 'vaGrid' && on) ? 'hidden' : '';
+                if (on) { g.scrollLeft = 0; g.querySelectorAll('.svc').forEach(function (x) { x.classList.add('in'); }); }
+            });
+        });
         sheet.addEventListener('click', function (e) { if (e.target === sheet) sheet.close(); });
 
         /* ───── Sectores ───── */
