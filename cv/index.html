@@ -1,0 +1,750 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <!-- Google Tag Manager -->
+    <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+    new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+    j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+    'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+    })(window,document,'script','dataLayer','GTM-PTCQ3XJK');</script>
+    <!-- End Google Tag Manager -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Central de Alarmas | Presentación corporativa</title>
+    <meta name="description" content="Central de Alarmas: seguridad electrónica y monitoreo 24/7 desde 1947. Clientes, cobertura, servicios y sectores que atendemos.">
+    <meta name="theme-color" content="#063970">
+    <link rel="icon" href="../img/cda-logo-f.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --navy: #063970;
+            --navy-700: #0b4f92;
+            --navy-900: #061432;
+            --yellow: #f6eb17;
+            --sky: #e6f2f8;
+            --ink: #14213a;
+            --muted: #5f6b7d;
+            --line: #e3e8ef;
+            --bg: #f6f8fb;
+            --white: #ffffff;
+            --wa: #1fa855;
+            --r-sm: 10px;
+            --r-md: 16px;
+            --r-lg: 24px;
+            --shadow: 0 1px 2px rgba(16,24,40,.05), 0 8px 24px rgba(16,24,40,.06);
+            --shadow-lg: 0 20px 50px rgba(6,20,50,.18);
+            --head: 'Manrope', system-ui, sans-serif;
+            --body: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+            --wrap: min(1160px, 100% - 2.5rem);
+        }
+        *, *::before, *::after { box-sizing: border-box; }
+        html { scroll-behavior: smooth; scroll-padding-top: 76px; -webkit-text-size-adjust: 100%; }
+        html, body { overflow-x: clip; }
+        body { margin: 0; font-family: var(--body); color: var(--ink); background: var(--bg); line-height: 1.6; }
+        img { max-width: 100%; height: auto; display: block; }
+        a { color: inherit; }
+        button { font: inherit; color: inherit; cursor: pointer; }
+        h1, h2, h3, h4 { font-family: var(--head); line-height: 1.15; margin: 0; letter-spacing: -.02em; }
+        p { margin: 0; }
+        .wrap { width: var(--wrap); margin-inline: auto; }
+        :focus-visible { outline: 3px solid var(--yellow); outline-offset: 3px; border-radius: 6px; }
+
+        /* ───────── Header ───────── */
+        .top {
+            position: sticky; top: 0; z-index: 50;
+            background: rgba(255,255,255,.86);
+            backdrop-filter: saturate(160%) blur(14px); -webkit-backdrop-filter: saturate(160%) blur(14px);
+            border-bottom: 1px solid transparent; transition: border-color .3s, box-shadow .3s;
+        }
+        .top.scrolled { border-color: var(--line); box-shadow: 0 4px 20px rgba(16,24,40,.06); }
+        .top-in { display: flex; align-items: center; gap: 1rem; height: 64px; }
+        .top-logo img { height: 34px; width: auto; }
+        .top-nav { display: flex; gap: .25rem; margin-left: auto; }
+        .top-nav a {
+            text-decoration: none; font-size: .88rem; font-weight: 600; color: var(--muted);
+            padding: .45rem .8rem; border-radius: 999px; transition: color .2s, background .2s; white-space: nowrap;
+        }
+        .top-nav a:hover { color: var(--navy); }
+        .top-nav a.active { color: var(--navy); background: var(--sky); }
+        .btn {
+            display: inline-flex; align-items: center; justify-content: center; gap: .55rem;
+            font-family: var(--head); font-weight: 700; font-size: .95rem; text-decoration: none;
+            border: 0; border-radius: 999px; padding: .8rem 1.3rem; transition: transform .2s, box-shadow .2s, background .2s;
+        }
+        .btn:active { transform: scale(.97); }
+        .btn svg { width: 18px; height: 18px; flex: none; }
+        .btn-wa { background: var(--wa); color: #fff; box-shadow: 0 8px 20px rgba(31,168,85,.28); }
+        .btn-wa:hover { background: #18934a; }
+        .btn-yellow { background: var(--yellow); color: var(--navy-900); }
+        .btn-yellow:hover { box-shadow: 0 10px 26px rgba(246,235,23,.35); }
+        .btn-ghost { background: rgba(255,255,255,.1); color: #fff; border: 1px solid rgba(255,255,255,.3); }
+        .btn-ghost:hover { background: rgba(255,255,255,.18); }
+        .btn-line { background: #fff; color: var(--navy); border: 1px solid var(--line); }
+        .btn-line:hover { border-color: var(--navy); }
+        .top .btn { padding: .6rem 1.05rem; font-size: .88rem; }
+
+        /* ───────── Hero ───────── */
+        .hero {
+            position: relative; overflow: hidden; color: #fff;
+            background: var(--navy-900);
+            padding: clamp(3.5rem, 9vw, 6.5rem) 0 clamp(3rem, 7vw, 5rem);
+        }
+        .hero-bg { position: absolute; inset: 0; }
+        .hero-bg img { width: 100%; height: 100%; object-fit: cover; opacity: .45; transform: scale(1.06); animation: heroZoom 18s ease-out forwards; }
+        .hero-bg::after {
+            content: ''; position: absolute; inset: 0;
+            background:
+                radial-gradient(60% 80% at 85% 10%, rgba(11,92,173,.55), transparent 60%),
+                linear-gradient(180deg, rgba(6,20,50,.55) 0%, rgba(6,20,50,.85) 70%, var(--navy-900) 100%);
+        }
+        @keyframes heroZoom { to { transform: scale(1); } }
+        .hero .wrap { position: relative; }
+        .eyebrow {
+            display: inline-flex; align-items: center; gap: .5rem;
+            font-size: .78rem; font-weight: 600; letter-spacing: .12em; text-transform: uppercase;
+        }
+        .eyebrow::before { content: ''; width: 22px; height: 3px; border-radius: 3px; background: var(--yellow); }
+        .hero h1 { font-size: clamp(2.1rem, 6vw, 4rem); font-weight: 800; max-width: 15ch; margin: 1.1rem 0 1rem; }
+        .hero h1 em { font-style: normal; color: var(--yellow); }
+        .hero-lead { font-size: clamp(1rem, 2.2vw, 1.15rem); color: rgba(255,255,255,.82); max-width: 54ch; }
+        .hero-cta { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 2rem; }
+        .stats {
+            display: grid; grid-template-columns: repeat(4, 1fr); gap: 1px; margin-top: clamp(2.5rem, 6vw, 4rem);
+            background: rgba(255,255,255,.14); border: 1px solid rgba(255,255,255,.14); border-radius: var(--r-md); overflow: hidden;
+        }
+        .stat { background: rgba(6,20,50,.55); padding: 1.2rem 1.25rem; backdrop-filter: blur(6px); }
+        .stat b { display: block; font-family: var(--head); font-size: clamp(1.6rem, 4vw, 2.3rem); font-weight: 800; color: #fff; line-height: 1.1; }
+        .stat b span { color: var(--yellow); }
+        .stat small { color: rgba(255,255,255,.72); font-size: .85rem; }
+
+        /* ───────── Sections ───────── */
+        section.block { padding: clamp(3.5rem, 8vw, 6rem) 0; }
+        .head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 1rem 2rem; margin-bottom: clamp(1.75rem, 4vw, 2.75rem); }
+        .head .eyebrow { color: var(--navy); }
+        .head h2 { font-size: clamp(1.7rem, 4vw, 2.6rem); font-weight: 800; margin-top: .6rem; max-width: 20ch; }
+        .head p { color: var(--muted); max-width: 46ch; }
+        .white { background: #fff; }
+
+        /* Chips */
+        .chips { display: flex; gap: .5rem; overflow-x: auto; scrollbar-width: none; padding-bottom: 2px; }
+        .chips::-webkit-scrollbar { display: none; }
+        .chip {
+            flex: none; border: 1px solid var(--line); background: #fff; border-radius: 999px;
+            padding: .5rem 1rem; font-size: .88rem; font-weight: 600; color: var(--muted); transition: all .2s;
+        }
+        .chip:hover { border-color: var(--navy); color: var(--navy); }
+        .chip[aria-pressed="true"], .chip[aria-selected="true"] { background: var(--navy); border-color: var(--navy); color: #fff; }
+        .chip .n { opacity: .6; font-weight: 500; margin-left: .25rem; }
+
+        /* ───────── Clientes ───────── */
+        .logo-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: .75rem; margin-top: 1.5rem; }
+        .logo-card {
+            height: 92px; background: #fff; border: 1px solid var(--line); border-radius: var(--r-sm);
+            display: grid; place-items: center; padding: 1rem 1.25rem;
+            transition: opacity .35s, transform .35s, box-shadow .25s, border-color .25s;
+        }
+        .logo-card img { max-height: 46px; max-width: 100%; width: auto; object-fit: contain; filter: grayscale(1); opacity: .7; transition: filter .3s, opacity .3s; }
+        .logo-card:hover { border-color: #cfd8e3; box-shadow: var(--shadow); transform: translateY(-2px); }
+        .logo-card:hover img { filter: none; opacity: 1; }
+        .logo-card.out { display: none; }
+        .logo-card.pop { animation: pop .4s ease both; }
+        @keyframes pop { from { opacity: 0; transform: scale(.94); } to { opacity: 1; transform: none; } }
+        .clients-note { margin-top: 1.25rem; font-size: .85rem; color: var(--muted); }
+
+        /* ───────── Cobertura ───────── */
+        .cov { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: clamp(1.5rem, 4vw, 3rem); align-items: center; }
+        .map {
+            position: relative; background: linear-gradient(160deg, #fff, var(--sky)); border: 1px solid var(--line);
+            border-radius: var(--r-lg); padding: clamp(.75rem, 2vw, 1.5rem);
+        }
+        .map-in { position: relative; }
+        .pin {
+            position: absolute; transform: translate(-50%, -50%); border: 0; background: none; padding: 0;
+            width: 28px; height: 28px; display: grid; place-items: center;
+        }
+        .pin::before {
+            content: ''; position: absolute; inset: 0; border-radius: 50%; background: rgba(6,57,112,.22);
+            animation: ping 2.2s ease-out infinite;
+        }
+        .pin i {
+            position: relative; width: 14px; height: 14px; border-radius: 50%; background: var(--navy);
+            border: 3px solid #fff; box-shadow: 0 2px 8px rgba(6,57,112,.4); transition: transform .25s, background .25s;
+        }
+        .pin.active i { background: var(--yellow); transform: scale(1.35); box-shadow: 0 0 0 3px var(--navy); }
+        .pin-label {
+            position: absolute; bottom: calc(100% + 2px); left: 50%; transform: translateX(-50%);
+            background: var(--navy-900); color: #fff; font-size: .72rem; font-weight: 700; padding: .2rem .5rem; border-radius: 6px;
+            white-space: nowrap; opacity: 0; pointer-events: none; transition: opacity .2s;
+        }
+        .pin.active .pin-label, .pin:hover .pin-label { opacity: 1; }
+        @keyframes ping { 0% { transform: scale(.5); opacity: .9; } 100% { transform: scale(1.6); opacity: 0; } }
+        .branches { display: grid; gap: .6rem; }
+        .branch {
+            text-align: left; width: 100%; background: #fff; border: 1px solid var(--line); border-radius: var(--r-md);
+            padding: 1rem 1.15rem; display: grid; grid-template-columns: auto 1fr auto; gap: .9rem; align-items: center;
+            transition: border-color .2s, box-shadow .2s;
+        }
+        .branch .ic { width: 40px; height: 40px; border-radius: 12px; background: var(--sky); color: var(--navy); display: grid; place-items: center; transition: background .2s, color .2s; }
+        .branch .ic svg { width: 20px; height: 20px; }
+        .branch > div { min-width: 0; }
+        .branch h3 { font-size: 1rem; font-weight: 700; }
+        .branch p { font-size: .84rem; color: var(--muted); line-height: 1.45; }
+        .branch .go { font-size: .8rem; font-weight: 700; color: var(--navy); text-decoration: none; white-space: nowrap; display: none; }
+        .branch.active { border-color: var(--navy); box-shadow: 0 0 0 3px rgba(6,57,112,.08); }
+        .branch.active .ic { background: var(--navy); color: var(--yellow); }
+        .branch.active .go { display: inline; }
+        .cov-note {
+            margin-top: 1rem; display: flex; gap: .75rem; align-items: center; padding: .9rem 1.1rem; border-radius: var(--r-md);
+            background: var(--navy); color: #fff; font-size: .9rem;
+        }
+        .cov-note b { color: var(--yellow); }
+
+        /* ───────── Servicios ───────── */
+        .svc-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; }
+        .svc {
+            position: relative; overflow: hidden; border-radius: var(--r-md); border: 0; padding: 0; text-align: left;
+            aspect-ratio: 4 / 3.2; background: var(--navy-900); color: #fff; isolation: isolate;
+        }
+        .svc img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: -2; transition: transform .6s ease; }
+        .svc::after { content: ''; position: absolute; inset: 0; z-index: -1; background: linear-gradient(180deg, rgba(6,20,50,0) 30%, rgba(6,20,50,.92) 100%); }
+        .svc-body { position: absolute; left: 0; right: 0; bottom: 0; padding: 1.1rem 1.2rem; }
+        .svc-tag { display: inline-block; font-size: .7rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--navy-900); background: var(--yellow); border-radius: 5px; padding: .15rem .45rem; margin-bottom: .5rem; }
+        .svc h3 { font-size: 1.15rem; font-weight: 700; }
+        .svc p { font-size: .85rem; color: rgba(255,255,255,.8); margin-top: .3rem; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+        .svc .more { position: absolute; top: .9rem; right: .9rem; width: 34px; height: 34px; border-radius: 50%; background: rgba(255,255,255,.16); backdrop-filter: blur(6px); display: grid; place-items: center; transition: background .25s, transform .25s; }
+        .svc .more svg { width: 16px; height: 16px; }
+        .svc:hover img { transform: scale(1.06); }
+        .svc:hover .more { background: var(--yellow); color: var(--navy-900); transform: rotate(90deg); }
+        .svc.wide { grid-column: span 2; aspect-ratio: auto; min-height: 260px; }
+        .svc-sub { margin: 2.5rem 0 1rem; font-size: 1.15rem; font-weight: 700; display: flex; align-items: center; gap: .6rem; }
+        .svc-sub::after { content: ''; flex: 1; height: 1px; background: var(--line); }
+
+        /* Sheet / modal */
+        dialog.sheet {
+            border: 0; padding: 0; border-radius: var(--r-lg); width: min(560px, 100% - 2rem); max-height: 90vh;
+            box-shadow: var(--shadow-lg); overflow: hidden; color: var(--ink);
+        }
+        dialog.sheet::backdrop { background: rgba(6,20,50,.55); backdrop-filter: blur(3px); }
+        dialog.sheet[open] { animation: sheetIn .35s cubic-bezier(.2,.8,.2,1); }
+        @keyframes sheetIn { from { opacity: 0; transform: translateY(24px); } to { opacity: 1; transform: none; } }
+        .sheet-img { height: 220px; position: relative; }
+        .sheet-img img { width: 100%; height: 100%; object-fit: cover; }
+        .sheet-x { position: absolute; top: .8rem; right: .8rem; width: 38px; height: 38px; border-radius: 50%; border: 0; background: rgba(255,255,255,.92); display: grid; place-items: center; font-size: 1.3rem; line-height: 1; }
+        .sheet-body { padding: 1.4rem 1.5rem 1.6rem; overflow-y: auto; }
+        .sheet-body h3 { font-size: 1.45rem; font-weight: 800; }
+        .sheet-body > p { color: var(--muted); margin-top: .5rem; }
+        .sheet-list { list-style: none; padding: 0; margin: 1.1rem 0 1.4rem; display: grid; gap: .5rem; }
+        .sheet-list li { display: flex; gap: .6rem; font-size: .92rem; }
+        .sheet-list li::before { content: ''; flex: none; width: 18px; height: 18px; margin-top: 2px; border-radius: 50%; background: var(--sky) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23063970' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12l5 5L20 7'/%3E%3C/svg%3E") center / 11px no-repeat; }
+        .sheet-body .btn { width: 100%; }
+
+        /* ───────── Sectores ───────── */
+        .sec-tabs { margin-bottom: 1.25rem; }
+        .sec-panel {
+            display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); background: #fff; border: 1px solid var(--line);
+            border-radius: var(--r-lg); overflow: hidden; box-shadow: var(--shadow);
+        }
+        .sec-media { position: relative; min-height: 340px; background: var(--navy-900); }
+        .sec-media img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: .9; transition: opacity .4s; }
+        .sec-media::after { content: ''; position: absolute; inset: 0; background: linear-gradient(135deg, rgba(6,57,112,.55), rgba(6,20,50,.2)); }
+        .sec-badge { position: absolute; z-index: 1; left: 1.2rem; bottom: 1.2rem; background: var(--yellow); color: var(--navy-900); font-family: var(--head); font-weight: 800; padding: .5rem .85rem; border-radius: 10px; font-size: .9rem; }
+        .sec-info { padding: clamp(1.4rem, 3.5vw, 2.4rem); display: flex; flex-direction: column; gap: 1.1rem; }
+        .sec-info h3 { font-size: clamp(1.4rem, 3vw, 1.85rem); font-weight: 800; }
+        .sec-info > p { color: var(--muted); }
+        .sec-needs { display: flex; flex-wrap: wrap; gap: .45rem; }
+        .sec-needs span { font-size: .8rem; font-weight: 600; padding: .35rem .7rem; border-radius: 8px; background: var(--sky); color: var(--navy); }
+        .sec-logos { display: flex; flex-wrap: wrap; gap: .6rem 1.4rem; align-items: center; padding-top: 1rem; border-top: 1px dashed var(--line); }
+        .sec-logos img { height: 30px; width: auto; max-width: 110px; object-fit: contain; }
+        .sec-info .btn { align-self: flex-start; margin-top: auto; }
+        .fade-swap { animation: swap .45s ease both; }
+        @keyframes swap { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+
+        /* ───────── Certificaciones ───────── */
+        .certs { display: flex; flex-wrap: wrap; gap: 1.5rem 2.5rem; justify-content: center; align-items: center; padding: 1.75rem 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+        .certs img { height: 40px; width: auto; filter: grayscale(1); opacity: .65; transition: .3s; }
+        .certs img:hover { filter: none; opacity: 1; }
+        .certs-title { text-align: center; font-size: .78rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); margin-bottom: 1rem; }
+
+        /* ───────── Contacto ───────── */
+        .contact {
+            position: relative; overflow: hidden; border-radius: var(--r-lg); color: #fff;
+            background: radial-gradient(70% 100% at 100% 0%, #0b5cad 0%, transparent 60%), var(--navy);
+            padding: clamp(1.4rem, 5vw, 3.5rem); display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 2rem;
+        }
+        .contact::before { content: ''; position: absolute; right: -60px; bottom: -60px; width: 260px; height: 260px; border-radius: 50%; border: 40px solid rgba(246,235,23,.08); }
+        .contact h2 { font-size: clamp(1.8rem, 4.5vw, 2.8rem); font-weight: 800; margin: .8rem 0; }
+        .contact .lead { color: rgba(255,255,255,.8); max-width: 42ch; }
+        .contact .hero-cta { margin-top: 1.6rem; }
+        .c-list { display: grid; gap: .65rem; position: relative; }
+        .c-item {
+            display: flex; gap: .9rem; align-items: center; text-decoration: none; padding: .9rem 1rem; border-radius: var(--r-md);
+            background: rgba(255,255,255,.07); border: 1px solid rgba(255,255,255,.12); transition: background .2s;
+        }
+        a.c-item:hover { background: rgba(255,255,255,.13); }
+        .c-item .ic { width: 40px; height: 40px; flex: none; border-radius: 12px; background: rgba(246,235,23,.14); color: var(--yellow); display: grid; place-items: center; }
+        .c-item .ic svg { width: 19px; height: 19px; }
+        .c-item small { display: block; font-size: .75rem; color: rgba(255,255,255,.6); }
+        .c-item span { font-weight: 600; font-size: .95rem; overflow-wrap: anywhere; }
+        .c-item > div { min-width: 0; }
+        .socials { display: flex; gap: .5rem; margin-top: .4rem; }
+        .socials a { width: 40px; height: 40px; border-radius: 12px; display: grid; place-items: center; background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.12); transition: background .2s, color .2s; }
+        .socials a:hover { background: var(--yellow); color: var(--navy-900); }
+        .socials svg { width: 18px; height: 18px; }
+
+        footer { padding: 2rem 0 6rem; text-align: center; font-size: .82rem; color: var(--muted); }
+        footer img { height: 28px; margin: 0 auto .75rem; }
+        footer a { color: var(--navy); font-weight: 600; text-decoration: none; }
+
+        /* Mobile bar */
+        .mbar {
+            position: fixed; left: .75rem; right: .75rem; bottom: calc(.75rem + env(safe-area-inset-bottom)); z-index: 60;
+            display: none; gap: .5rem; padding: .5rem; border-radius: 999px; background: rgba(6,20,50,.92);
+            backdrop-filter: blur(12px); box-shadow: var(--shadow-lg); transform: translateY(150%); transition: transform .4s cubic-bezier(.2,.8,.2,1);
+        }
+        .mbar.show { transform: none; }
+        .mbar .btn { flex: 1; padding: .75rem 1rem; }
+        .mbar .call { flex: none; width: 48px; padding: 0; background: rgba(255,255,255,.12); color: #fff; }
+
+        /* Reveal */
+        .rv { opacity: 0; transform: translateY(22px); transition: opacity .7s ease, transform .7s ease; }
+        .rv.in { opacity: 1; transform: none; }
+
+        /* ───────── Responsive ───────── */
+        @media (max-width: 980px) {
+            .top-nav { display: none; }
+            .top .btn { margin-left: auto; }
+            .cov, .contact, .sec-panel { grid-template-columns: minmax(0, 1fr); }
+            .sec-media { min-height: 220px; }
+            .stats { grid-template-columns: repeat(2, 1fr); }
+            .svc-grid { grid-template-columns: repeat(2, 1fr); }
+        }
+        @media (max-width: 640px) {
+            :root { --wrap: calc(100% - 2rem); }
+            .top .btn span { display: none; }
+            .top .btn { padding: .6rem; width: 40px; height: 40px; }
+            .hero-cta .btn { flex: 1 1 100%; }
+            .chips { flex-wrap: wrap; overflow: visible; }
+            .chip { padding: .45rem .85rem; font-size: .84rem; }
+            .logo-grid { grid-template-columns: repeat(2, 1fr); gap: .6rem; }
+            .logo-card { height: 80px; }
+            .logo-card img { filter: none; opacity: 1; max-height: 40px; }
+            .svc-grid { grid-template-columns: 1fr; }
+            .svc.wide { grid-column: auto; aspect-ratio: 16 / 10; min-height: 0; }
+            .svc { aspect-ratio: 16 / 10; }
+            .svc p { -webkit-line-clamp: 1; }
+            .branch { grid-template-columns: auto 1fr; }
+            .branch .go { grid-column: 2; }
+            .mbar { display: flex; }
+            dialog.sheet { width: 100%; max-width: 100%; margin: auto 0 0; border-radius: var(--r-lg) var(--r-lg) 0 0; max-height: 88vh; }
+            dialog.sheet[open] { animation-name: sheetUp; }
+            .sheet-img { height: 180px; }
+        }
+        @keyframes sheetUp { from { transform: translateY(100%); } to { transform: none; } }
+        @media (prefers-reduced-motion: reduce) {
+            *, *::before, *::after { animation: none !important; transition: none !important; }
+            html { scroll-behavior: auto; }
+            .rv { opacity: 1; transform: none; }
+        }
+    </style>
+</head>
+<body>
+    <!-- Google Tag Manager (noscript) -->
+    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-PTCQ3XJK"
+    height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+    <!-- End Google Tag Manager (noscript) -->
+
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+        <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0 0 12.04 2zm.01 1.67c4.58 0 8.31 3.73 8.31 8.31 0 4.58-3.73 8.31-8.31 8.31-1.51 0-2.93-.39-4.13-1.08l-.3-.18-3.12.82.83-3.04-.2-.32a8.188 8.188 0 0 1-1.26-4.38c0-4.58 3.73-8.31 8.31-8.31zM8.53 7.33c-.16 0-.43.06-.66.31-.22.25-.87.86-.87 2.07 0 1.22.89 2.39 1 2.56.12.17 1.76 2.67 4.25 3.73.59.27 1.05.42 1.41.53.59.19 1.13.16 1.56.1.48-.07 1.46-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.07-.1-.23-.16-.48-.27-.25-.14-1.47-.74-1.69-.82-.23-.08-.37-.12-.56.12-.16.25-.64.81-.78.97-.15.17-.29.19-.53.07-.26-.13-1.06-.39-2-1.23-.74-.66-1.23-1.47-1.38-1.72-.12-.24-.01-.39.11-.5.13-.13.28-.32.43-.5.14-.18.17-.31.26-.49.09-.19.04-.36-.02-.51-.05-.15-.24-.6-.33-.82-.09-.22-.18-.19-.26-.2h-.23z"/></symbol>
+        <symbol id="i-phone" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
+        <symbol id="i-mail" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></g></symbol>
+        <symbol id="i-pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-4.4 7-11a7 7 0 0 0-14 0c0 6.6 7 11 7 11Z"/><circle cx="12" cy="10" r="2.4"/></g></symbol>
+        <symbol id="i-clock" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></g></symbol>
+        <symbol id="i-plus" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" d="M12 5v14M5 12h14"/></symbol>
+        <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14M12 5l7 7-7 7"/></symbol>
+    </svg>
+
+    <!-- ───────── Header ───────── -->
+    <header class="top" id="top">
+        <div class="wrap top-in">
+            <a href="#inicio" class="top-logo" aria-label="Central de Alarmas, inicio"><img src="../img/cda-logo-f.svg" alt="Central de Alarmas" width="103" height="34"></a>
+            <nav class="top-nav" aria-label="Secciones">
+                <a href="#clientes">Clientes</a>
+                <a href="#cobertura">Cobertura</a>
+                <a href="#servicios">Servicios</a>
+                <a href="#sectores">Sectores</a>
+                <a href="#contacto">Contacto</a>
+            </nav>
+            <a class="btn btn-wa" data-wa href="#" target="_blank" rel="noopener" aria-label="Comunicarse por WhatsApp">
+                <svg><use href="#i-wa"/></svg><span>Comunicarse</span>
+            </a>
+        </div>
+    </header>
+
+    <main>
+        <!-- ───────── Hero ───────── -->
+        <section class="hero" id="inicio">
+            <div class="hero-bg"><img src="../img/optimized/hero-poster-v2.jpg" alt="" fetchpriority="high"></div>
+            <div class="wrap">
+                <span class="eyebrow">Seguridad electrónica · Desde 1947</span>
+                <h1>Protegemos lo que mueve a <em>México</em>.</h1>
+                <p class="hero-lead">Empresa 100% mexicana, parte de Grupo Seguridad Integral. Diseñamos, instalamos y monitoreamos sistemas de seguridad para hogares, PyMES y corporativos, con una central operando las 24 horas.</p>
+                <div class="hero-cta">
+                    <a class="btn btn-yellow" data-wa href="#" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>Solicitar información</a>
+                    <a class="btn btn-ghost" href="#servicios">Ver servicios <svg><use href="#i-arrow"/></svg></a>
+                </div>
+                <div class="stats">
+                    <div class="stat"><b data-count="79"><span>+</span>0</b><small>años de experiencia</small></div>
+                    <div class="stat"><b>24/7</b><small>central de monitoreo</small></div>
+                    <div class="stat"><b data-count="5">0</b><small>sucursales en el país</small></div>
+                    <div class="stat"><b data-count="14">0</b><small>servicios especializados</small></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ───────── Clientes ───────── -->
+        <section class="block white" id="clientes">
+            <div class="wrap">
+                <div class="head rv">
+                    <div>
+                        <span class="eyebrow">Clientes</span>
+                        <h2>Marcas líderes confían su seguridad en nosotros</h2>
+                    </div>
+                    <p>Cadenas de restaurantes, tiendas, marcas de lujo y empresas de traslado de valores operan con nuestro monitoreo.</p>
+                </div>
+                <div class="chips rv" role="group" aria-label="Filtrar clientes por sector" id="clientFilter"></div>
+                <div class="logo-grid" id="logoGrid"></div>
+            </div>
+        </section>
+
+        <!-- ───────── Cobertura ───────── -->
+        <section class="block" id="cobertura">
+            <div class="wrap">
+                <div class="head rv">
+                    <div>
+                        <span class="eyebrow">Cobertura</span>
+                        <h2>Presencia nacional, atención local</h2>
+                    </div>
+                    <p>Cinco sucursales para instalar y dar mantenimiento cerca de tu operación, con monitoreo centralizado para todo el país.</p>
+                </div>
+                <div class="cov">
+                    <div class="map rv">
+                        <div class="map-in" id="map">
+                            <img src="../img/mapa-v2.svg" alt="Mapa de México con las sucursales de Central de Alarmas" width="1920" height="1240">
+                        </div>
+                    </div>
+                    <div class="rv">
+                        <div class="branches" id="branches"></div>
+                        <div class="cov-note"><svg width="22" height="22" style="flex:none;color:var(--yellow)"><use href="#i-clock"/></svg><span>Central de monitoreo <b>24/7, los 365 días</b>, para clientes en toda la República.</span></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ───────── Servicios ───────── -->
+        <section class="block white" id="servicios">
+            <div class="wrap">
+                <div class="head rv">
+                    <div>
+                        <span class="eyebrow">Servicios</span>
+                        <h2>Todo lo que tu operación necesita, en un solo proveedor</h2>
+                    </div>
+                    <p>Toca cualquier servicio para ver qué incluye y solicitar información.</p>
+                </div>
+                <div class="svc-grid" id="svcGrid"></div>
+                <h3 class="svc-sub rv">Valor agregado</h3>
+                <div class="svc-grid" id="vaGrid"></div>
+            </div>
+        </section>
+
+        <!-- ───────── Sectores ───────── -->
+        <section class="block" id="sectores">
+            <div class="wrap">
+                <div class="head rv">
+                    <div>
+                        <span class="eyebrow">Sectores</span>
+                        <h2>Soluciones a la medida de cada industria</h2>
+                    </div>
+                    <p>Cada sector tiene riesgos distintos. Así los resolvemos.</p>
+                </div>
+                <div class="chips sec-tabs rv" role="tablist" aria-label="Sectores" id="secTabs"></div>
+                <div class="sec-panel rv" id="secPanel" role="tabpanel"></div>
+            </div>
+        </section>
+
+        <!-- ───────── Certificaciones ───────── -->
+        <section class="wrap" aria-label="Certificaciones y distintivos" style="padding-bottom:clamp(3rem,6vw,4.5rem)">
+            <p class="certs-title">Certificaciones y distintivos</p>
+            <div class="certs rv">
+                <img src="../img/Certificaciones/Logo-ISO9001.png" alt="ISO 9001" loading="lazy">
+                <img src="../img/Certificaciones/Logo-DNV.png" alt="DNV" loading="lazy">
+                <img src="../img/Certificaciones/Logo-ALAS.png" alt="ALAS" loading="lazy">
+                <img src="../img/Certificaciones/Logo-ESR.png" alt="Empresa Socialmente Responsable" loading="lazy">
+                <img src="../img/Certificaciones/Logo-Seproban.png" alt="Seproban" loading="lazy">
+                <img src="../img/Certificaciones/Logo-Bosch.png" alt="Bosch" loading="lazy">
+                <img src="../img/Certificaciones/Logo-Honeywell.png" alt="Honeywell" loading="lazy">
+                <img src="../img/Certificaciones/Logo-Ajax.png" alt="Ajax" loading="lazy">
+            </div>
+        </section>
+
+        <!-- ───────── Contacto ───────── -->
+        <section class="wrap" id="contacto" style="padding-bottom:2rem">
+            <div class="contact rv">
+                <div style="position:relative">
+                    <span class="eyebrow">Contacto</span>
+                    <h2>¿Listo para proteger lo que más importa?</h2>
+                    <p class="lead">Escríbenos y te respondemos en horario de oficina. Cuéntanos qué necesitas proteger y te enviamos una propuesta.</p>
+                    <div class="hero-cta">
+                        <a class="btn btn-wa" data-wa href="#" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>Comunicarse por WhatsApp</a>
+                        <a class="btn btn-ghost" href="tel:+525551340800"><svg><use href="#i-phone"/></svg>Llamar</a>
+                    </div>
+                </div>
+                <div class="c-list">
+                    <a class="c-item" data-wa href="#" target="_blank" rel="noopener"><span class="ic"><svg><use href="#i-wa"/></svg></span><div><small>WhatsApp</small><span>55 3253 4159</span></div></a>
+                    <a class="c-item" href="tel:+525551340800"><span class="ic"><svg><use href="#i-phone"/></svg></span><div><small>Teléfono</small><span>55 5134 0800</span></div></a>
+                    <a class="c-item" href="mailto:ventas@centraldealarmas.com.mx?subject=Solicitud%20de%20informaci%C3%B3n%20(CV%20corporativo)"><span class="ic"><svg><use href="#i-mail"/></svg></span><div><small>Correo</small><span>ventas@<wbr>centraldealarmas.com.mx</span></div></a>
+                    <div class="c-item"><span class="ic"><svg><use href="#i-clock"/></svg></span><div><small>Horario</small><span>Lunes a viernes · 8:00 a 18:00</span></div></div>
+                    <div class="socials" aria-label="Redes sociales">
+                        <a href="https://www.facebook.com/NewCAMSA/?locale=es_LA" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v2H8v4h2v8h4v-8h3l1-4h-4V8z"/></svg></a>
+                        <a href="https://www.instagram.com/centraldealarmas.mx/?hl=es" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a>
+                        <a href="https://www.linkedin.com/company/central-de-alarmas-de-m%C3%A9xico" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4 3a2 2 0 1 1 0 4 2 2 0 0 1 0-4zM2 9h4v12H2zM9 9h4v1.7c.6-1 1.9-2 3.9-2 4 0 4.1 2.7 4.1 6V21h-4v-5.5c0-1.5 0-3.3-2-3.3s-2.3 1.5-2.3 3.2V21H9z"/></svg></a>
+                        <a href="https://www.tiktok.com/@centraldealarmasdemexico?lang=es" target="_blank" rel="noopener" aria-label="TikTok"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M16 3c.3 2.3 1.7 3.9 4 4.1v3.3c-1.5 0-2.8-.4-4-1.2v6.3A5.5 5.5 0 1 1 10.5 10v3.4a2.2 2.2 0 1 0 2.2 2.2V3H16z"/></svg></a>
+                        <a href="https://www.youtube.com/channel/UCHBXHHeJ6mpRiPTteQ6AUUA" target="_blank" rel="noopener" aria-label="YouTube"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M22 8.2a3 3 0 0 0-2.1-2.1C18 5.6 12 5.6 12 5.6s-6 0-7.9.5A3 3 0 0 0 2 8.2 31 31 0 0 0 1.6 12 31 31 0 0 0 2 15.8a3 3 0 0 0 2.1 2.1c1.9.5 7.9.5 7.9.5s6 0 7.9-.5a3 3 0 0 0 2.1-2.1c.3-1.2.4-2.5.4-3.8s-.1-2.6-.4-3.8zM10 15V9l5.2 3L10 15z"/></svg></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <img src="../img/cda-logo-f.svg" alt="Central de Alarmas" width="85" height="28">
+        <p>© <span id="yr"></span> Central de Alarmas · Parte de Grupo Seguridad Integral · <a href="https://centraldealarmas.com.mx/" target="_blank" rel="noopener">centraldealarmas.com.mx</a></p>
+    </footer>
+
+    <div class="mbar" id="mbar">
+        <a class="btn call" href="tel:+525551340800" aria-label="Llamar"><svg><use href="#i-phone"/></svg></a>
+        <a class="btn btn-wa" data-wa href="#" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>Comunicarse</a>
+    </div>
+
+    <dialog class="sheet" id="sheet" aria-labelledby="sheetTitle">
+        <div class="sheet-img"><img id="sheetImg" alt=""><button class="sheet-x" id="sheetX" aria-label="Cerrar">×</button></div>
+        <div class="sheet-body">
+            <h3 id="sheetTitle"></h3>
+            <p id="sheetDesc"></p>
+            <ul class="sheet-list" id="sheetList"></ul>
+            <a class="btn btn-wa" id="sheetWa" href="#" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg>Solicitar información</a>
+        </div>
+    </dialog>
+
+    <script>
+    (function () {
+        /* WhatsApp: el mensaje indica la página de origen del lead */
+        var WA_NUMBER = '525532534159';
+        var PAGE_NAME = 'CV corporativo';
+        function waLink(topic) {
+            var msg = 'Hola, quiero comunicarme con Central de Alarmas para solicitar información' +
+                (topic ? ' sobre ' + topic : '') + '. (Página: ' + PAGE_NAME + ')';
+            return 'https://wa.me/' + WA_NUMBER + '?text=' + encodeURIComponent(msg);
+        }
+        document.querySelectorAll('[data-wa]').forEach(function (a) {
+            a.href = waLink(a.getAttribute('data-wa'));
+            a.addEventListener('click', function () {
+                (window.dataLayer = window.dataLayer || []).push({ event: 'whatsapp_click', pagina: PAGE_NAME, tema: a.getAttribute('data-wa') || 'general' });
+            });
+        });
+
+        var I = '../img/';
+
+        /* ───── Clientes ───── */
+        var SECTORS = { hosp: 'Hospitality', retail: 'Retail', premium: 'Marcas premium', valores: 'Traslados y bancos' };
+        var CLIENTS = [
+            ['Alsea', 'Clientes/alsea.png', 'hosp'], ['Starbucks', 'Clientes/starbucks.png', 'hosp'], ['Burger King', 'Clientes/burger-king.png', 'hosp'],
+            ["Domino's", 'Clientes/dominos.png', 'hosp'], ["Chili's", 'Clientes/chilis.png', 'hosp'], ['Vips', 'Clientes/vips.png', 'hosp'],
+            ["P.F. Chang's", 'Clientes/pf-changs.png', 'hosp'], ['Corazón de Barro', 'Clientes/corazon-de-barro.png', 'hosp'], ["Italianni's", 'Partners/Italiannis.png', 'hosp', 1.8],
+            ["McDonald's", 'Partners/McDonalds.png', 'hosp'],
+            ['Soriana', 'Clientes/soriana.png', 'retail'], ['Office Depot', 'Clientes/office-depot.png', 'retail'], ['Puma', 'Clientes/puma.png', 'retail'],
+            ['Bardahl', 'Clientes/bardahl.png', 'retail'], ['Cantia', 'Clientes/cantia.png', 'retail'], ['MacStore', 'Clientes/macstore.png', 'retail'],
+            ['Lumen', 'Clientes/lumen.png', 'retail'], ['Mundo Joven', 'Clientes/mundo-joven.png', 'retail'], ['Sephora', 'Partners/Sephora.png', 'retail', 1.4],
+            ['El Palacio de Hierro', 'Clientes/palacio-de-hierro.png', 'premium'], ['Mercedes-Benz', 'Clientes/mercedes-benz.png', 'premium'],
+            ['Bottega Veneta', 'Clientes/bottega-veneta.png', 'premium'], ['Balenciaga', 'Clientes/balenciaga.png', 'premium'],
+            ['Gucci', 'Partners/PART_GUCCI.png', 'premium'], ['Prada', 'Partners/PART_PRADA.png', 'premium'], ['Ferragamo', 'Partners/Ferragamo.svg', 'premium'],
+            ['Cometra', 'Cometra.png', 'valores'], ['Sepsa', 'Partners/Sepsa.png', 'valores', 1.6], ['Euronet', 'Partners/Euronet.png', 'valores']
+        ];
+        var grid = document.getElementById('logoGrid');
+        grid.innerHTML = CLIENTS.map(function (c) {
+            return '<div class="logo-card" data-s="' + c[2] + '"><img src="' + I + c[1] + '" alt="' + c[0] + '"' + (c[3] ? ' style="transform:scale(' + c[3] + ')"' : '') + ' loading="lazy" decoding="async"></div>';
+        }).join('');
+        var filter = document.getElementById('clientFilter');
+        var keys = ['all'].concat(Object.keys(SECTORS));
+        filter.innerHTML = keys.map(function (k, i) {
+            var n = k === 'all' ? CLIENTS.length : CLIENTS.filter(function (c) { return c[2] === k; }).length;
+            return '<button class="chip" data-f="' + k + '" aria-pressed="' + (i === 0) + '">' + (k === 'all' ? 'Todos' : SECTORS[k]) + '<span class="n">' + n + '</span></button>';
+        }).join('');
+        filter.addEventListener('click', function (e) {
+            var b = e.target.closest('.chip'); if (!b) return;
+            filter.querySelectorAll('.chip').forEach(function (x) { x.setAttribute('aria-pressed', x === b); });
+            var f = b.dataset.f;
+            grid.querySelectorAll('.logo-card').forEach(function (card) {
+                var show = f === 'all' || card.dataset.s === f;
+                card.classList.toggle('out', !show);
+                card.classList.remove('pop');
+                if (show) { void card.offsetWidth; card.classList.add('pop'); }
+            });
+        });
+
+        /* ───── Cobertura ───── */
+        var BRANCHES = [
+            { id: 'cdmx', name: 'Ciudad de México', tag: 'Matriz', addr: '5 de Febrero 283, Col. Obrera, Cuauhtémoc, C.P. 06800, CDMX', q: 'Central de Alarmas CDMX', x: 59.5, y: 74.1 },
+            { id: 'mty', name: 'Monterrey', addr: 'Av. Paseo de los Leones 860, Local 2A, Col. Leones, C.P. 64600, Monterrey, N.L.', q: 'Central de Alarmas Monterrey', x: 56.5, y: 40 },
+            { id: 'gdl', name: 'Guadalajara', addr: 'José María Vigil 2312, Int. 5, Italia Providencia, C.P. 44656, Guadalajara, Jal.', q: 'Central de Alarmas Guadalajara', x: 45.5, y: 66.5 },
+            { id: 'qro', name: 'Querétaro', addr: 'Av. México 61 N, Plaza de las Américas, C.P. 76050, Querétaro, Qro.', q: 'Central de Alarmas Querétaro', x: 57, y: 65.4 },
+            { id: 'pue', name: 'Puebla', addr: 'Av. 17 Poniente 916, Int. 8, Col. Centro, C.P. 72090, Puebla, Pue.', q: 'Central de Alarmas Puebla', x: 63.5, y: 76 }
+        ];
+        var map = document.getElementById('map'), list = document.getElementById('branches');
+        BRANCHES.forEach(function (b) {
+            map.insertAdjacentHTML('beforeend', '<button class="pin" data-b="' + b.id + '" style="left:' + b.x + '%;top:' + b.y + '%" aria-label="Sucursal ' + b.name + '"><i></i><span class="pin-label">' + b.name + '</span></button>');
+            list.insertAdjacentHTML('beforeend',
+                '<div class="branch" data-b="' + b.id + '" role="button" tabindex="0">' +
+                '<span class="ic"><svg><use href="#i-pin"/></svg></span>' +
+                '<div><h3>' + b.name + (b.tag ? ' <small style="font-size:.7rem;color:var(--navy);background:var(--sky);padding:.1rem .45rem;border-radius:5px;margin-left:.3rem">' + b.tag + '</small>' : '') + '</h3><p>' + b.addr + '</p></div>' +
+                '<a class="go" href="https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(b.q) + '" target="_blank" rel="noopener">Cómo llegar →</a></div>');
+        });
+        function selectBranch(id) {
+            document.querySelectorAll('[data-b]').forEach(function (el) { el.classList.toggle('active', el.dataset.b === id); });
+        }
+        document.getElementById('cobertura').addEventListener('click', function (e) {
+            if (e.target.closest('.go')) return;
+            var el = e.target.closest('[data-b]'); if (el) selectBranch(el.dataset.b);
+        });
+        list.addEventListener('keydown', function (e) {
+            var el = e.target.closest('.branch');
+            if (el && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); selectBranch(el.dataset.b); }
+        });
+        selectBranch('cdmx');
+
+        /* ───── Servicios ───── */
+        var S = I + 'Servicios/';
+        var SERVICES = [
+            { t: 'Monitoreo 24/7', tag: 'Núcleo', img: 'Monitoreo.jpg', wide: true, d: 'Personal especializado vigila tus sistemas las 24 horas, valida cada evento y activa el protocolo acordado.', l: ['Central de monitoreo propia', 'Compatible con Ajax, Alarm.com, Total Connect 2.0 y Connect Alarm', 'Reportes de aperturas, cierres y eventos'] },
+            { t: 'Videovigilancia', img: 'Videovigilancia.jpg', d: 'Cámaras de alta definición con grabación continua y visualización remota.', l: ['Grabación continua', 'Acceso remoto desde el celular', 'Diseño de cobertura por zona'] },
+            { t: 'Sistema de intrusión', img: 'Intrusi%C3%B3n.jpg', d: 'Detección temprana de accesos no autorizados con alerta inmediata a la central.', l: ['Sensores perimetrales e interiores', 'Alerta inmediata a la central', 'Botones de pánico'] },
+            { t: 'Control de acceso', img: 'ControlDeAcceso.jpg', d: 'Gestiona quién entra, a dónde y a qué hora en tus instalaciones.', l: ['Tarjetas, biométricos o códigos', 'Bitácora de accesos', 'Administración por áreas y horarios'] },
+            { t: 'Detección de incendios', img: 'Incendios.jpg', d: 'Detección temprana de humo y calor con notificación automática.', l: ['Detectores de humo y temperatura', 'Notificación automática', 'Equipos certificados'] },
+            { t: 'Videoverificación', img: 'Videoverificacion.jpg', d: 'Confirmación visual de cada alarma para reducir falsas alarmas y responder mejor.', l: ['Imagen del evento en segundos', 'Menos falsas alarmas', 'Respuesta más precisa'] },
+            { t: 'Niebla de seguridad', img: 'Niebla.webp', d: 'Genera niebla densa en segundos para impedir que el intruso vea y se lleve tus bienes.', l: ['Activación en segundos', 'Ideal para tiendas y bodegas', 'No daña mercancía ni personas'] },
+            { t: 'Alertamiento sísmico', img: 'Sismos.png', d: 'Alerta temprana ante sismos para proteger a las personas y tu operación.', l: ['Alerta oficial temprana', 'Señal audible en todo el inmueble', 'Apoyo a protocolos de protección civil'] },
+            { t: 'Rastreo GPS', img: 'RastreoGPS.jpg', d: 'Localización en tiempo real de vehículos y activos móviles.', l: ['Ubicación en tiempo real', 'Historial de recorridos', 'Alertas por zona'] },
+            { t: 'Antenas y comunicación', img: 'Antenas.jpg', wide: true, d: 'Comunicación inalámbrica de respaldo para que tus señales siempre lleguen a la central.', l: ['Respaldo ante cortes de línea', 'Transmisión en tiempo real', 'Mayor confiabilidad'] }
+        ];
+        var VA = [
+            { t: 'Acceso web corporativo', img: 'ValorAgregado/AccesoWeb.jpg', d: 'Plataforma para consultar y gestionar tus sistemas desde cualquier dispositivo.', l: ['Consulta de eventos', 'Todas tus sucursales en un lugar', 'Desde cualquier dispositivo'] },
+            { t: 'Soluciones integrales', img: 'ValorAgregado/SolucionesIntegrales.jpg', d: 'Diseño e implementación de sistemas completos adaptados a tu operación.', l: ['Proyecto llave en mano', 'Integración de varios sistemas', 'Un solo proveedor'] },
+            { t: 'Análisis de riesgo', img: 'ValorAgregado/AnalisisRiesgo.jpg', d: 'Evaluamos vulnerabilidades y diseñamos una estrategia de seguridad para tu inmueble.', l: ['Visita y diagnóstico', 'Mapa de vulnerabilidades', 'Recomendación priorizada'] },
+            { t: 'Mantenimiento preventivo', img: 'ValorAgregado/MantenimientoPreventivo.jpg', d: 'Programas periódicos para que tus sistemas funcionen siempre al 100%.', l: ['Visitas programadas', 'Pruebas de funcionamiento', 'Menos fallas y falsas alarmas'] }
+        ];
+        function svcCard(s, i, group) {
+            return '<button class="svc rv' + (s.wide ? ' wide' : '') + '" data-g="' + group + '" data-i="' + i + '" aria-haspopup="dialog">' +
+                '<img src="' + S + s.img + '" alt="" loading="lazy" decoding="async">' +
+                '<span class="more"><svg><use href="#i-plus"/></svg></span>' +
+                '<span class="svc-body">' + (s.tag ? '<span class="svc-tag">' + s.tag + '</span>' : '') + '<h3>' + s.t + '</h3><p>' + s.d + '</p></span></button>';
+        }
+        document.getElementById('svcGrid').innerHTML = SERVICES.map(function (s, i) { return svcCard(s, i, 's'); }).join('');
+        document.getElementById('vaGrid').innerHTML = VA.map(function (s, i) { return svcCard(s, i, 'v'); }).join('');
+
+        var sheet = document.getElementById('sheet');
+        document.getElementById('servicios').addEventListener('click', function (e) {
+            var c = e.target.closest('.svc'); if (!c) return;
+            var s = (c.dataset.g === 's' ? SERVICES : VA)[+c.dataset.i];
+            document.getElementById('sheetImg').src = S + s.img;
+            document.getElementById('sheetTitle').textContent = s.t;
+            document.getElementById('sheetDesc').textContent = s.d;
+            document.getElementById('sheetList').innerHTML = s.l.map(function (x) { return '<li>' + x + '</li>'; }).join('');
+            var wa = document.getElementById('sheetWa');
+            wa.href = waLink(s.t);
+            wa.onclick = function () { (window.dataLayer = window.dataLayer || []).push({ event: 'whatsapp_click', pagina: PAGE_NAME, tema: s.t }); };
+            if (sheet.showModal) sheet.showModal(); else sheet.setAttribute('open', '');
+        });
+        document.getElementById('sheetX').addEventListener('click', function () { sheet.close(); });
+        sheet.addEventListener('click', function (e) { if (e.target === sheet) sheet.close(); });
+
+        /* ───── Sectores ───── */
+        var SECS = [
+            { id: 'hosp', name: 'Hospitality', img: S + 'Videovigilancia.jpg', title: 'Restaurantes y cadenas', d: 'Operaciones con muchas sucursales, horarios extendidos y manejo de efectivo. Centralizamos el monitoreo de todas tus unidades y te reportamos aperturas y cierres.', needs: ['Aperturas y cierres', 'Videoverificación', 'Botón de pánico', 'Multisucursal'] },
+            { id: 'retail', name: 'Retail', img: S + 'Niebla.webp', title: 'Tiendas y centros comerciales', d: 'Protegemos inventario y personal en piso de venta y bodega, con respuesta inmediata fuera de horario.', needs: ['Niebla de seguridad', 'Intrusión', 'Videovigilancia', 'Control de acceso'] },
+            { id: 'premium', name: 'Marcas premium', img: S + 'ControlDeAcceso.jpg', title: 'Lujo, joyería y automotriz', d: 'Mercancía de alto valor que exige protocolos estrictos, discreción y tecnología de primer nivel.', needs: ['Protocolos a la medida', 'Control de acceso', 'Niebla de seguridad', 'Monitoreo 24/7'] },
+            { id: 'valores', name: 'Traslados y bancos', img: S + 'Monitoreo.jpg', title: 'Traslado de valores y banca', d: 'Seguridad para bóvedas, cajeros y centros de efectivo, con normas y certificaciones del sector.', needs: ['Rastreo GPS', 'Alertamiento sísmico', 'Videoverificación', 'Antenas de respaldo'] },
+            { id: 'pyme', name: 'Hogar y PyMES', img: S + 'Intrusi%C3%B3n.jpg', title: 'Hogares y negocios', d: 'Paquetes de alarma monitoreada con app en tu celular, instalación profesional y atención cercana.', needs: ['Alarma monitoreada', 'App en tu celular', 'Cámaras', 'Instalación profesional'] }
+        ];
+        var tabs = document.getElementById('secTabs'), panel = document.getElementById('secPanel');
+        tabs.innerHTML = SECS.map(function (s, i) {
+            return '<button class="chip" role="tab" id="tab-' + s.id + '" aria-controls="secPanel" aria-selected="' + (i === 0) + '" data-s="' + s.id + '">' + s.name + '</button>';
+        }).join('');
+        function showSec(id) {
+            var s = SECS.filter(function (x) { return x.id === id; })[0];
+            tabs.querySelectorAll('.chip').forEach(function (b) { b.setAttribute('aria-selected', b.dataset.s === id); });
+            panel.setAttribute('aria-labelledby', 'tab-' + id);
+            var logos = CLIENTS.filter(function (c) { return c[2] === id; }).slice(0, 6);
+            panel.innerHTML =
+                '<div class="sec-media"><img src="' + s.img + '" alt="" loading="lazy"><span class="sec-badge">' + s.name + '</span></div>' +
+                '<div class="sec-info fade-swap"><h3>' + s.title + '</h3><p>' + s.d + '</p>' +
+                '<div class="sec-needs">' + s.needs.map(function (n) { return '<span>' + n + '</span>'; }).join('') + '</div>' +
+                (logos.length ? '<div class="sec-logos">' + logos.map(function (c) { return '<img src="' + I + c[1] + '" alt="' + c[0] + '" loading="lazy">'; }).join('') + '</div>' : '') +
+                '<a class="btn btn-wa" target="_blank" rel="noopener" href="' + waLink('soluciones para ' + s.name) + '"><svg><use href="#i-wa"/></svg>Solicitar información</a></div>';
+        }
+        tabs.addEventListener('click', function (e) { var b = e.target.closest('.chip'); if (b) showSec(b.dataset.s); });
+        tabs.addEventListener('keydown', function (e) {
+            if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return;
+            var bs = [].slice.call(tabs.querySelectorAll('.chip')), i = bs.indexOf(document.activeElement);
+            var n = bs[(i + (e.key === 'ArrowRight' ? 1 : bs.length - 1)) % bs.length]; n.focus(); showSec(n.dataset.s);
+        });
+        showSec('hosp');
+
+        /* ───── Header, nav activa, barra móvil ───── */
+        var top = document.getElementById('top'), mbar = document.getElementById('mbar'), hero = document.getElementById('inicio');
+        function onScroll() {
+            var y = window.scrollY;
+            top.classList.toggle('scrolled', y > 10);
+            var nearEnd = window.innerHeight + y > document.body.scrollHeight - 420;
+            mbar.classList.toggle('show', y > hero.offsetHeight * .6 && !nearEnd);
+        }
+        window.addEventListener('scroll', onScroll, { passive: true }); onScroll();
+
+        var navLinks = document.querySelectorAll('.top-nav a');
+        if ('IntersectionObserver' in window) {
+            var secObs = new IntersectionObserver(function (entries) {
+                entries.forEach(function (en) {
+                    if (en.isIntersecting) navLinks.forEach(function (a) { a.classList.toggle('active', a.getAttribute('href') === '#' + en.target.id); });
+                });
+            }, { rootMargin: '-45% 0px -50% 0px' });
+            ['clientes', 'cobertura', 'servicios', 'sectores', 'contacto'].forEach(function (id) { secObs.observe(document.getElementById(id)); });
+
+            var rvObs = new IntersectionObserver(function (entries) {
+                entries.forEach(function (en) { if (en.isIntersecting) { en.target.classList.add('in'); rvObs.unobserve(en.target); } });
+            }, { threshold: .12 });
+            document.querySelectorAll('.rv').forEach(function (el) { rvObs.observe(el); });
+
+            var cObs = new IntersectionObserver(function (entries) {
+                entries.forEach(function (en) {
+                    if (!en.isIntersecting) return;
+                    var el = en.target, end = +el.dataset.count, plus = el.querySelector('span'), t0 = null;
+                    cObs.unobserve(el);
+                    function step(t) {
+                        if (!t0) t0 = t;
+                        var p = Math.min((t - t0) / 1200, 1), v = Math.round(end * (1 - Math.pow(1 - p, 3)));
+                        el.textContent = v; if (plus) el.prepend(plus);
+                        if (p < 1) requestAnimationFrame(step);
+                    }
+                    requestAnimationFrame(step);
+                });
+            });
+            document.querySelectorAll('[data-count]').forEach(function (el) { cObs.observe(el); });
+        } else {
+            document.querySelectorAll('.rv').forEach(function (el) { el.classList.add('in'); });
+            document.querySelectorAll('[data-count]').forEach(function (el) { var p = el.querySelector('span'); el.textContent = el.dataset.count; if (p) el.prepend(p); });
+        }
+        document.getElementById('yr').textContent = new Date().getFullYear();
+    })();
+    </script>
+</body>
+</html>
