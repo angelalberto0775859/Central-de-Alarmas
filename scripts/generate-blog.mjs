@@ -8,7 +8,7 @@ import { execFileSync } from 'node:child_process';
 const siteUrl = 'https://centraldealarmas.website';
 const updated = '2026-12-28';
 const assetVersion = '20261228';
-const styles = 'logo80-20261228';
+const styles = 'logo-20261228b';
 
 const context = { window: {} };
 vm.createContext(context);
@@ -124,7 +124,7 @@ const header = (root, light) => `
     height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <!-- End Google Tag Manager (noscript) -->
     <header id="main-header"${light ? ' class="scrolled"' : ''}>
-        <div class="logo"><a href="${root}index.html#inicio"><img src="${root}img/cda-logo-80-${light ? 'color' : 'blanco'}.svg" alt="Central de Alarmas" width="203" height="46"></a></div>
+        <div class="logo"><a href="${root}index.html#inicio"><img src="${root}img/cda-logo-f.svg" alt="Central de Alarmas" width="109" height="36"></a></div>
         <nav id="main-nav">
             <a href="${root}index.html#servicios-preview">Servicios</a>
             <a href="${root}index.html#packages-section">Paquetes</a>
@@ -144,7 +144,7 @@ const footer = (root) => `
         <div class="footer-inner">
             <div class="footer-top">
                 <div class="footer-brand">
-                    <div class="logo"><a href="${root}index.html#inicio"><img src="${root}img/cda-logo-80-blanco.svg" alt="Central de Alarmas" width="203" height="46" loading="lazy"></a></div>
+                    <div class="logo"><a href="${root}index.html#inicio"><img src="${root}img/CDA_LOGO.svg" alt="Central de Alarmas" width="109" height="36" loading="lazy"></a></div>
                     <p style="margin-top:1rem;">Empresa mexicana de seguridad electrónica con 80 años protegiendo lo que más importa.</p>
                 </div>
                 <div class="footer-col">
@@ -185,7 +185,7 @@ const footer = (root) => `
 </html>
 `;
 
-const organization = { '@type': 'Organization', '@id': `${siteUrl}/#organizacion`, name: 'Central de Alarmas', url: `${siteUrl}/`, logo: { '@type': 'ImageObject', url: `${siteUrl}/img/cda-logo-80-color.svg` } };
+const organization = { '@type': 'Organization', '@id': `${siteUrl}/#organizacion`, name: 'Central de Alarmas', url: `${siteUrl}/`, logo: { '@type': 'ImageObject', url: `${siteUrl}/img/CDA_LOGO.svg` } };
 const breadcrumbs = (items) => ({ '@type': 'BreadcrumbList', itemListElement: items.map(([name, item], i) => ({ '@type': 'ListItem', position: i + 1, name, item })) });
 
 /* ─── Índice del blog ─── */
@@ -205,8 +205,8 @@ fs.writeFileSync('blog.html', `${head({
         breadcrumbs([['Inicio', `${siteUrl}/`], ['Blog', `${siteUrl}/blog.html`]])
     ] },
     extra: `
-    <link rel="stylesheet" href="./css/aniversario.css?v=20261228d">
-    <script src="./js/aniversario.js?v=20261228" defer></script>`
+    <link rel="stylesheet" href="./css/aniversario.css?v=20261228e">
+    <script src="./js/aniversario.js?v=20261228e" defer></script>`
 })}
 <body class="blog-page">${header('', false)}
     <main>

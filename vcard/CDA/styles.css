@@ -60,7 +60,7 @@ body {
 
 .main-logo {
     margin-top: 10px;
-    width: 190px;
+    width: 100px;
     height: auto;
     filter: brightness(1.1) contrast(1.1);
 }
@@ -323,7 +323,7 @@ body {
     }
     
     .main-logo {
-        width: 210px;
+        width: 120px;
     }
     
     .profile-img {

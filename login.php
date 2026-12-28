@@ -205,7 +205,7 @@ $googleReady = cdaGoogleOAuthReady();
             min-height:62px;
             color:#fff;
         }
-        .brand img { width:220px; display:block; }
+        .brand img { width:154px; display:block; }
         .nav { display:flex; flex-wrap:wrap; gap:.62rem; justify-content:flex-end; }
         .nav a {
             min-height:40px;
@@ -446,7 +446,7 @@ $googleReady = cdaGoogleOAuthReady();
     <div class="shell">
         <header class="topbar">
             <a class="brand" href="index.html" aria-label="Central de Alarmas">
-                <img src="img/cda-logo-80-blanco.svg" alt="Central de Alarmas">
+                <img src="img/cda-logo-f.svg" alt="Central de Alarmas">
             </a>
             <nav class="nav" aria-label="Navegacion">
                 <a href="crear-ticket.php">Crear ticket</a>

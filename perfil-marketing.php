@@ -196,7 +196,7 @@ $initials = cdaProfileInitials($user['nombre']);
             color: #fff;
         }
         .topbar img {
-            width: 220px;
+            width: 140px;
             display: block;
             filter: drop-shadow(0 10px 18px rgba(0,0,0,.18));
         }
@@ -743,7 +743,7 @@ $initials = cdaProfileInitials($user['nombre']);
     <div class="shell">
         <!-- Header Navigation Bar -->
         <header class="topbar">
-            <a href="index.html"><img src="img/cda-logo-80-blanco.svg" alt="Central de Alarmas"></a>
+            <a href="index.html"><img src="img/cda-logo-f.svg" alt="Central de Alarmas"></a>
             <nav class="nav" aria-label="Navegación principal">
                 <?php if (cdaMarketingCanViewAllTickets($user['rol'])): ?><a href="estadisticas-marketing.php">Estadísticas</a><?php endif; ?>
                 <?php if (cdaMarketingCanViewAllTickets($user['rol'])): ?><a href="panel-marketing.php">Tickets</a><?php endif; ?>

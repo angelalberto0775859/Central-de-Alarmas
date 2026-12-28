@@ -37,7 +37,7 @@ main > section#nosotros { background-position: left -6vw bottom 2.5rem; }
 .aniv[open] { animation: aniv-in 0.5s cubic-bezier(0.16, 1, 0.3, 1); }
 .aniv[open]::backdrop { animation: aniv-fade 0.3s ease; }
 
-.aniv-logo { display: block; width: min(400px, 100%); height: auto; margin: 0 auto 1.75rem; }
+.aniv-logo { display: block; width: min(190px, 100%); height: auto; margin: 0 auto 1.75rem; }
 
 .aniv-years {
     display: flex;

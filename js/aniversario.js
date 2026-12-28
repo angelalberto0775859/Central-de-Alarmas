@@ -28,7 +28,7 @@
             <button type="button" class="aniv-close" data-cerrar aria-label="Cerrar">
                 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
             </button>
-            <img class="aniv-logo" src="img/cda-logo-80-blanco.svg" alt="Central de Alarmas, 80 años" width="822" height="186">
+            <img class="aniv-logo" src="img/cda-logo-f.svg" alt="Central de Alarmas" width="309" height="102">
             <div class="aniv-years notranslate" aria-hidden="true"><span>1947</span><span class="aniv-line"></span><span data-anio>2027</span></div>
             <h2 id="aniv-titulo">80 años protegiendo lo que más importa</h2>
             <p>Estamos de aniversario. Gracias a los hogares, negocios y empresas de México que confían su seguridad en nosotros.</p>

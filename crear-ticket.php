@@ -20,7 +20,7 @@ $user = cdaRequireLogin();
     <meta name="robots" content="noindex, nofollow">
     <meta name="theme-color" content="#063970">
     <link rel="icon" type="image/svg+xml" href="/contigo/Img/favicon.svg">
-    <link rel="preload" href="img/cda-logo-80-blanco.svg" as="image">
+    <link rel="preload" href="img/cda-logo-f.svg" as="image">
     <style>
         :root {
             --blue: #063970;
@@ -103,7 +103,7 @@ $user = cdaRequireLogin();
         }
 
         .brand img {
-            width: 220px;
+            width: 146px;
             height: auto;
             display: block;
         }
@@ -828,7 +828,7 @@ $user = cdaRequireLogin();
     <div class="page-shell">
         <header class="topbar">
             <a class="brand" href="index.html" aria-label="Ir al inicio de Central de Alarmas">
-                <img src="img/cda-logo-80-blanco.svg" alt="Central de Alarmas">
+                <img src="img/cda-logo-f.svg" alt="Central de Alarmas">
             </a>
             <nav class="nav" aria-label="Navegacion">
                 <?php if (cdaMarketingCanViewAllTickets($user['rol'])): ?><a class="admin-link" href="estadisticas-marketing.php">Estadísticas</a><?php endif; ?>

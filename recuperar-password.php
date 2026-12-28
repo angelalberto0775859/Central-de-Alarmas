@@ -57,7 +57,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         body { min-height:100vh; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif; color:var(--ink); background:linear-gradient(135deg,#061226,#063970 58%,#031025); display:grid; place-items:center; padding:1rem; }
         .card { width:min(480px,100%); border:1px solid rgba(255,255,255,.24); border-radius:var(--radius); background:linear-gradient(180deg,rgba(255,255,255,.98),rgba(248,251,255,.95)); box-shadow:var(--shadow); padding:1.35rem; }
         .brand { display:block; margin-bottom:1rem; }
-        .brand img { width:220px; display:block; }
+        .brand img { width:150px; display:block; }
         h1 { color:var(--blue); font-size:1.65rem; line-height:1.1; margin-bottom:.45rem; }
         p { color:var(--muted); line-height:1.55; margin-bottom:1rem; }
         form { display:grid; gap:.85rem; }
@@ -77,7 +77,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <!-- End Google Tag Manager (noscript) -->
     <main class="card">
-        <a class="brand" href="index.html" aria-label="Central de Alarmas"><img src="img/cda-logo-80-color.svg" alt="Central de Alarmas"></a>
+        <a class="brand" href="index.html" aria-label="Central de Alarmas"><img src="img/cda-logo-f.svg" alt="Central de Alarmas"></a>
         <h1>Recuperar contraseña</h1>
         <p>Te enviaremos un enlace al correo registrado para definir una nueva contraseña de acceso.</p>
         <?php if ($message): ?><div class="success"><?php echo htmlspecialchars($message); ?></div><?php endif; ?>

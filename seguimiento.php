@@ -156,7 +156,7 @@ if ($folio) {
         .ambient-point { --size:2px; --x:50vw; --y:50vh; --dx:18px; --dy:-22px; --duration:18s; --delay:0s; position:absolute; left:var(--x); top:var(--y); width:var(--size); height:var(--size); border-radius:50%; background:rgba(255,255,255,.55); box-shadow:0 0 calc(var(--size) * 4) rgba(166,205,255,.28); opacity:.42; transform:translate3d(0,0,0); animation:ambientDrift var(--duration) ease-in-out var(--delay) infinite alternate; }
         @keyframes ambientDrift { 0% { transform:translate3d(0,0,0); opacity:.18; } 38% { opacity:.56; } 100% { transform:translate3d(var(--dx), var(--dy), 0); opacity:.32; } }
         .topbar { display:flex; align-items:center; justify-content:space-between; gap:1rem; min-height:64px; color:#fff; margin-bottom:clamp(2rem,5vw,3.8rem); }
-        .topbar img { width:220px; display:block; filter:drop-shadow(0 10px 18px rgba(0,0,0,.18)); }
+        .topbar img { width:140px; display:block; filter:drop-shadow(0 10px 18px rgba(0,0,0,.18)); }
         .nav { display:flex; flex-wrap:wrap; gap:.55rem; align-items:center; justify-content:flex-end; }
         .nav a {
             min-height:40px;
@@ -351,7 +351,7 @@ if ($folio) {
     <div class="ambient-points" aria-hidden="true"></div>
     <div class="shell">
         <header class="topbar">
-            <a href="index.html"><img src="img/cda-logo-80-blanco.svg" alt="Central de Alarmas"></a>
+            <a href="index.html"><img src="img/cda-logo-f.svg" alt="Central de Alarmas"></a>
             <nav class="nav" aria-label="Navegacion">
                 <?php if ($currentUser): ?>
                     <?php if (cdaMarketingCanViewAllTickets($currentUser['rol'])): ?><a href="estadisticas-marketing.php">Estadísticas</a><?php endif; ?>
