@@ -230,8 +230,8 @@
             <div class="footer-inner">
                 <div class="footer-top">
                     <div class="footer-brand">
-                        <div class="logo"><a href="../index.html#inicio"><img src="../img/CDA_LOGO.svg" alt="Central de Alarmas"></a></div>
-                        <p style="margin-top:1rem;">Empresa mexicana de seguridad electronica con mas de 79 anos protegiendo lo que mas importa.</p>
+                        <div class="logo"><a href="../index.html#inicio"><img src="../img/cda-logo-80-blanco.svg" alt="Central de Alarmas"></a></div>
+                        <p style="margin-top:1rem;">Empresa mexicana de seguridad electronica con 80 años protegiendo lo que mas importa.</p>
                     </div>
                     <div class="footer-col">
                         <h4>Navegacion</h4>

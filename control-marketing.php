@@ -98,7 +98,7 @@ foreach ($tickets as $ticket) {
         .ambient-point { --size:2px; --x:50vw; --y:50vh; --dx:18px; --dy:-22px; --duration:18s; --delay:0s; position:absolute; left:var(--x); top:var(--y); width:var(--size); height:var(--size); border-radius:50%; background:rgba(255,255,255,.55); box-shadow:0 0 calc(var(--size) * 4) rgba(166,205,255,.28); opacity:.42; transform:translate3d(0,0,0); animation:ambientDrift var(--duration) ease-in-out var(--delay) infinite alternate; }
         @keyframes ambientDrift { 0% { transform:translate3d(0,0,0); opacity:.18; } 38% { opacity:.56; } 100% { transform:translate3d(var(--dx), var(--dy), 0); opacity:.32; } }
         .topbar { display:flex; justify-content:space-between; align-items:center; gap:1rem; min-height:64px; margin-bottom:1rem; color:#fff; }
-        .topbar img { width:140px; display:block; filter:drop-shadow(0 10px 18px rgba(0,0,0,.18)); }
+        .topbar img { width:220px; display:block; filter:drop-shadow(0 10px 18px rgba(0,0,0,.18)); }
         .nav { display:flex; flex-wrap:wrap; gap:.55rem; align-items:center; justify-content:flex-end; }
         .nav a { min-height:40px; display:inline-flex; align-items:center; color:rgba(255,255,255,.86); text-decoration:none; border:1px solid rgba(255,255,255,.2); border-radius:var(--radius); padding:.62rem .78rem; background:rgba(255,255,255,.08); font-size:.8rem; font-weight:850; white-space:nowrap; transition:background .18s ease, color .18s ease, border-color .18s ease, box-shadow .18s ease; }
         .nav a:hover { background:rgba(255,255,255,.15); color:#fff; border-color:rgba(255,255,255,.34); }
@@ -199,7 +199,7 @@ foreach ($tickets as $ticket) {
         @media (max-width:620px) { .story-strip { grid-template-columns:1fr; } .board { grid-template-columns:1fr; overflow:visible; } .lane { min-height:auto; } }
         @media (prefers-reduced-motion:reduce) { .ambient-point { animation:none; } }
     </style>
-    <link rel="stylesheet" href="css/marketing-app.css">
+    <link rel="stylesheet" href="css/marketing-app.css?v=logo80-20261228">
 </head>
 <body>
     <!-- Google Tag Manager (noscript) -->
@@ -209,7 +209,7 @@ foreach ($tickets as $ticket) {
     <div class="ambient-points" aria-hidden="true"></div>
     <div class="shell">
         <header class="topbar">
-            <a href="index.html"><img src="img/cda-logo-f.svg" alt="Central de Alarmas"></a>
+            <a href="index.html"><img src="img/cda-logo-80-color.svg" alt="Central de Alarmas"></a>
             <nav class="nav" aria-label="Navegacion">
                 <?php if (cdaMarketingCanViewAllTickets($user['rol'])): ?><a class="admin-link" href="estadisticas-marketing.php">Estadísticas</a><?php endif; ?>
                 <?php if (cdaMarketingCanViewAllTickets($user['rol'])): ?><a class="admin-link" href="panel-marketing.php">Tickets</a><?php endif; ?>

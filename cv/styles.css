@@ -193,13 +193,17 @@ body {
 }
 
 .hero-logo {
-    width: 280px;
+    width: 440px;
     height: auto;
     max-width: 100%;
     filter: drop-shadow(0 10px 25px rgba(0, 0, 0, 0.1));
     transition: transform 0.3s ease;
     display: block;
     margin: 0 auto;
+}
+
+.dark-theme .hero-logo {
+    content: url("../img/cda-logo-80-blanco.svg");
 }
 
 .hero-logo:hover {
@@ -227,7 +231,7 @@ body {
     }
     
     .hero-logo {
-        width: 200px;
+        width: 320px;
     }
     
     .hero-title {
@@ -241,7 +245,7 @@ body {
     }
     
     .hero-logo {
-        width: 160px;
+        width: 260px;
     }
     
     .hero-title {

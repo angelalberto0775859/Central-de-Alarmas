@@ -85,8 +85,16 @@ header#main-header.scrolled {
 }
 
 .logo img {
-    height: 36px;
+    height: 46px;
     transition: filter 0.4s ease;
+}
+
+/* Header blanco al hacer scroll: usar el logo a color. El fondo de tamaño 0 lo precarga. */
+#main-header .logo {
+    background: url("../img/cda-logo-80-color.svg") no-repeat 0 0 / 0 0;
+}
+#main-header.scrolled .logo img {
+    content: url("../img/cda-logo-80-color.svg");
 }
 
 nav {
@@ -3659,7 +3667,7 @@ footer::after {
 }
 
 .footer-brand .logo img {
-    height: 36px;
+    height: 46px;
     margin-bottom: 1rem;
 }
 
@@ -3959,7 +3967,7 @@ footer::after {
         padding: 0.6rem 1.5rem;
     }
     .logo img {
-        height: 32px;
+        height: 40px;
     }
 
     /* Navigation */
@@ -5187,5 +5195,18 @@ footer::after {
 
     .company-values-media img {
         min-height: 240px;
+    }
+}
+
+/* Logo 80 años (más ancho): menú compacto para que quepa en tablets y laptops chicas */
+@media (min-width: 768px) and (max-width: 1180px) {
+    header#main-header,
+    header#main-header.scrolled {
+        padding-left: 1.5rem;
+        padding-right: 1.5rem;
+    }
+    #main-nav a:not(.nav-cta) {
+        padding-left: 0.5rem;
+        padding-right: 0.5rem;
     }
 }

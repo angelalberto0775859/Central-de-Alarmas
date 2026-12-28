@@ -140,12 +140,12 @@ const blogHtml = `<!DOCTYPE html>
     <script type="application/ld+json">${JSON.stringify(collectionSchema)}</script>
     <link rel="preconnect" href="https://unpkg.com" crossorigin>
     <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
-    <link rel="stylesheet" href="./css/styles.css" />
+    <link rel="stylesheet" href="./css/styles.css?v=logo80-20261228" />
 </head>
 <body class="blog-page">
     <header id="main-header">
         <div class="logo">
-            <a href="index.html#inicio"><img src="img/cda-logo-f.svg" alt="Central de Alarmas"></a>
+            <a href="index.html#inicio"><img src="img/cda-logo-80-blanco.svg" alt="Central de Alarmas"></a>
         </div>
         <nav id="main-nav">
             <a href="index.html#servicios-preview">Servicios</a>
@@ -173,7 +173,7 @@ const blogHtml = `<!DOCTYPE html>
                 <p>Lecturas breves sobre monitoreo, videovigilancia, alertamiento y prevencion. Contenido pensado para decidir con mas claridad antes de invertir en seguridad.</p>
                 <div class="news-trust-strip" aria-label="Indicadores editoriales">
                     <div><strong>24/7</strong><span>vision operativa</span></div>
-                    <div><strong>79+</strong><span>anos de experiencia</span></div>
+                    <div><strong>80</strong><span>años de experiencia</span></div>
                     <div><strong>MX</strong><span>contexto local</span></div>
                 </div>
             </div>
@@ -202,9 +202,9 @@ ${blogSuggestions}    </main>
             <div class="footer-top">
                 <div class="footer-brand">
                     <div class="logo">
-                        <a href="index.html#inicio"><img src="img/CDA_LOGO.svg" alt="Central de Alarmas"></a>
+                        <a href="index.html#inicio"><img src="img/cda-logo-80-blanco.svg" alt="Central de Alarmas"></a>
                     </div>
-                    <p style="margin-top:1rem;">Empresa mexicana de seguridad electronica con mas de 79 anos protegiendo lo que mas importa.</p>
+                    <p style="margin-top:1rem;">Empresa mexicana de seguridad electronica con 80 años protegiendo lo que mas importa.</p>
                 </div>
                 <div class="footer-col">
                     <h4>Navegacion</h4>
@@ -267,7 +267,7 @@ const articleHtml = (post) => {
         publisher: {
             '@type': 'Organization',
             name: 'Central de Alarmas',
-            logo: { '@type': 'ImageObject', url: `${siteUrl}/img/CDA_LOGO.svg` }
+            logo: { '@type': 'ImageObject', url: `${siteUrl}/img/cda-logo-80-color.svg` }
         },
         mainEntityOfPage: `${siteUrl}/blog/${post.slug}.html`
     };
@@ -289,11 +289,11 @@ const articleHtml = (post) => {
     <meta name="twitter:card" content="summary_large_image">
     <script type="application/ld+json">${JSON.stringify(schema)}</script>
     <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
-    <link rel="stylesheet" href="../css/styles.css" />
+    <link rel="stylesheet" href="../css/styles.css?v=logo80-20261228" />
 </head>
 <body class="blog-page article-page">
     <header id="main-header" class="scrolled">
-        <div class="logo"><a href="../index.html#inicio"><img src="../img/cda-logo-f.svg" alt="Central de Alarmas"></a></div>
+        <div class="logo"><a href="../index.html#inicio"><img src="../img/cda-logo-80-color.svg" alt="Central de Alarmas"></a></div>
         <nav id="main-nav">
             <a href="../index.html#servicios-preview">Servicios</a>
             <a href="../index.html#packages-section">Paquetes</a>
@@ -334,7 +334,7 @@ ${post.sections.map((section) => `
     <footer class="article-footer">
         <div class="footer-inner">
             <div class="footer-top">
-                <div class="footer-brand"><div class="logo"><a href="../index.html#inicio"><img src="../img/CDA_LOGO.svg" alt="Central de Alarmas"></a></div><p style="margin-top:1rem;">Empresa mexicana de seguridad electronica con mas de 79 anos protegiendo lo que mas importa.</p></div>
+                <div class="footer-brand"><div class="logo"><a href="../index.html#inicio"><img src="../img/cda-logo-80-blanco.svg" alt="Central de Alarmas"></a></div><p style="margin-top:1rem;">Empresa mexicana de seguridad electronica con 80 años protegiendo lo que mas importa.</p></div>
                 <div class="footer-col"><h4>Navegacion</h4><a href="../index.html#servicios-preview">Servicios</a><a href="../index.html#nosotros">Nosotros</a><a href="../index.html#contacto">Contacto</a><a href="../blog.html">News</a><a href="../empleos.html" data-i18n="nav.jobs">Empleos</a></div>
                 <div class="footer-col"><h4>Legal</h4><a href="../pdf/POLÍTICA DE ATENCIÓN A CLIENTES 2025 HOME.pdf" target="_blank">Terminos y Condiciones</a><a href="../aviso-de-privacidad.html" target="_blank">Politica de Privacidad</a></div>
             </div>
