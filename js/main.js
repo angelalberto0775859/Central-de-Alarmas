@@ -1183,7 +1183,7 @@ function requestScrollUpdate() {
 }
 
 function loadDeferredHeroVideo() {
-    const video = document.getElementById('background-video');
+    const video = document.querySelector('#background-video, .news-hero-video');
     if (!video || video.dataset.loaded === 'true') return;
     const source = video.querySelector('source[data-src]');
     if (!source) return;

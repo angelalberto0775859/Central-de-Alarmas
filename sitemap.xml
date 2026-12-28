@@ -1,195 +1,99 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://centraldealarmas.com.mx/</loc>
-    <lastmod>2026-07-22</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
+    <loc>https://centraldealarmas.website/</loc>
+    <lastmod>2026-12-28</lastmod>
   </url>
   <url>
-    <loc>https://centraldealarmas.com.mx/empresa.html</loc>
-    <lastmod>2026-07-22</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <loc>https://centraldealarmas.website/empresa.html</loc>
+    <lastmod>2026-12-28</lastmod>
   </url>
   <url>
-    <loc>https://centraldealarmas.com.mx/blog.html</loc>
-    <lastmod>2026-07-22</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <loc>https://centraldealarmas.website/blog.html</loc>
+    <lastmod>2026-12-28</lastmod>
   </url>
   <url>
-    <loc>https://centraldealarmas.com.mx/empleos.html</loc>
-    <lastmod>2026-07-22</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <loc>https://centraldealarmas.website/empleos.html</loc>
+    <lastmod>2026-12-28</lastmod>
   </url>
   <url>
-    <loc>https://centraldealarmas.com.mx/contigo/</loc>
-    <lastmod>2026-06-08</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <loc>https://centraldealarmas.website/vacantes/monitorista.html</loc>
+    <lastmod>2026-12-28</lastmod>
   </url>
   <url>
-    <loc>https://centraldealarmas.com.mx/vcard/</loc>
-    <lastmod>2026-06-08</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
+    <loc>https://centraldealarmas.website/vacantes/tecnico-instalador.html</loc>
+    <lastmod>2026-12-28</lastmod>
   </url>
   <url>
-    <loc>https://centraldealarmas.com.mx/vcard/CDA/</loc>
-    <lastmod>2026-06-08</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
+    <loc>https://centraldealarmas.website/vacantes/ejecutivo-cobranza.html</loc>
+    <lastmod>2026-12-28</lastmod>
   </url>
   <url>
-    <loc>https://centraldealarmas.com.mx/vcard/CDA/mauro_lopez.html</loc>
-    <lastmod>2026-06-08</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.4</priority>
+    <loc>https://centraldealarmas.website/cv/</loc>
+    <lastmod>2026-12-28</lastmod>
   </url>
   <url>
-    <loc>https://centraldealarmas.com.mx/vcard/CDA/francisco_ventura.html</loc>
-    <lastmod>2026-06-08</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.4</priority>
+    <loc>https://centraldealarmas.website/contigo/</loc>
+    <lastmod>2026-12-28</lastmod>
   </url>
   <url>
-    <loc>https://centraldealarmas.com.mx/vcard/CDA/karyna_hernandez.html</loc>
-    <lastmod>2026-11-24</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.4</priority>
+    <loc>https://centraldealarmas.website/blog/como-funciona-centro-monitoreo.html</loc>
+    <lastmod>2026-12-28</lastmod>
   </url>
   <url>
-    <loc>https://centraldealarmas.com.mx/vcard/CDA/angelica_martinez.html</loc>
-    <lastmod>2026-12-07</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.4</priority>
+    <loc>https://centraldealarmas.website/blog/que-es-un-sistema-de-seguridad.html</loc>
+    <lastmod>2026-12-28</lastmod>
   </url>
   <url>
-    <loc>https://centraldealarmas.com.mx/vcard/CDA/jessica_martinez.html</loc>
-    <lastmod>2026-12-07</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.4</priority>
+    <loc>https://centraldealarmas.website/blog/camaras-seguridad-negocio.html</loc>
+    <lastmod>2026-12-28</lastmod>
   </url>
   <url>
-    <loc>https://centraldealarmas.com.mx/vcard/Alarmas_vigilancia/david_ysunza.html</loc>
-    <lastmod>2026-06-08</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.4</priority>
+    <loc>https://centraldealarmas.website/blog/camaras-en-hoteles.html</loc>
+    <lastmod>2026-12-28</lastmod>
   </url>
   <url>
-    <loc>https://centraldealarmas.com.mx/vcard/Mistica_excelencia/gerardo_alejandre.html</loc>
-    <lastmod>2026-06-08</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.4</priority>
+    <loc>https://centraldealarmas.website/blog/alerta-sismica-utilidad.html</loc>
+    <lastmod>2026-12-28</lastmod>
   </url>
   <url>
-    <loc>https://centraldealarmas.com.mx/vacantes/monitorista.html</loc>
-    <lastmod>2026-07-22</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <loc>https://centraldealarmas.website/blog/deteccion-incendios-inversion-salva-vidas.html</loc>
+    <lastmod>2026-12-28</lastmod>
   </url>
   <url>
-    <loc>https://centraldealarmas.com.mx/vacantes/tecnico-instalador.html</loc>
-    <lastmod>2026-07-22</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <loc>https://centraldealarmas.website/blog/central-de-alarmas-empresa-mexicana.html</loc>
+    <lastmod>2026-12-28</lastmod>
   </url>
   <url>
-    <loc>https://centraldealarmas.com.mx/vacantes/ejecutivo-cobranza.html</loc>
-    <lastmod>2026-07-22</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
+    <loc>https://centraldealarmas.website/blog/tips-seguridad-negocio.html</loc>
+    <lastmod>2026-12-28</lastmod>
   </url>
   <url>
-    <loc>https://centraldealarmas.com.mx/blog/como-funciona-centro-monitoreo.html</loc>
-    <lastmod>2026-07-22</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
+    <loc>https://centraldealarmas.website/blog/modus-operandi-robo-casa.html</loc>
+    <lastmod>2026-12-28</lastmod>
   </url>
   <url>
-    <loc>https://centraldealarmas.com.mx/blog/que-es-un-sistema-de-seguridad.html</loc>
-    <lastmod>2026-07-22</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
+    <loc>https://centraldealarmas.website/blog/camara-seguridad-borrosa.html</loc>
+    <lastmod>2026-12-28</lastmod>
   </url>
   <url>
-    <loc>https://centraldealarmas.com.mx/blog/camaras-seguridad-negocio.html</loc>
-    <lastmod>2026-07-22</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
+    <loc>https://centraldealarmas.website/blog/donde-comprar-camaras-seguridad-casa.html</loc>
+    <lastmod>2026-12-28</lastmod>
   </url>
   <url>
-    <loc>https://centraldealarmas.com.mx/blog/camaras-en-hoteles.html</loc>
-    <lastmod>2026-07-22</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
+    <loc>https://centraldealarmas.website/blog/alarma-casa-monitoreo-24-7.html</loc>
+    <lastmod>2026-12-28</lastmod>
   </url>
   <url>
-    <loc>https://centraldealarmas.com.mx/blog/alerta-sismica-utilidad.html</loc>
-    <lastmod>2026-07-22</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
+    <loc>https://centraldealarmas.website/blog/control-acceso-empresas-mexico.html</loc>
+    <lastmod>2026-12-28</lastmod>
   </url>
   <url>
-    <loc>https://centraldealarmas.com.mx/blog/deteccion-incendios-inversion-salva-vidas.html</loc>
-    <lastmod>2026-07-22</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
+    <loc>https://centraldealarmas.website/blog/mantenimiento-camaras-seguridad.html</loc>
+    <lastmod>2026-12-28</lastmod>
   </url>
   <url>
-    <loc>https://centraldealarmas.com.mx/blog/central-de-alarmas-empresa-mexicana.html</loc>
-    <lastmod>2026-07-22</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://centraldealarmas.com.mx/blog/tips-seguridad-negocio.html</loc>
-    <lastmod>2026-07-22</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://centraldealarmas.com.mx/blog/modus-operandi-robo-casa.html</loc>
-    <lastmod>2026-07-22</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://centraldealarmas.com.mx/blog/camara-seguridad-borrosa.html</loc>
-    <lastmod>2026-07-22</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://centraldealarmas.com.mx/blog/donde-comprar-camaras-seguridad-casa.html</loc>
-    <lastmod>2026-07-22</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://centraldealarmas.com.mx/blog/alarma-casa-monitoreo-24-7.html</loc>
-    <lastmod>2026-07-22</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://centraldealarmas.com.mx/blog/control-acceso-empresas-mexico.html</loc>
-    <lastmod>2026-07-22</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://centraldealarmas.com.mx/blog/mantenimiento-camaras-seguridad.html</loc>
-    <lastmod>2026-07-22</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://centraldealarmas.com.mx/blog/seguridad-pymes-alarmas-camaras.html</loc>
-    <lastmod>2026-07-22</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
+    <loc>https://centraldealarmas.website/blog/seguridad-pymes-alarmas-camaras.html</loc>
+    <lastmod>2026-12-28</lastmod>
   </url>
 </urlset>

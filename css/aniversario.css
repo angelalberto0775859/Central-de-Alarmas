@@ -8,7 +8,7 @@ main > section#clientes,
 main > section#nosotros,
 main > section.services-empresa,
 main > section.careers-about-section,
-main > section.blog-intro-section {
+main > section.blog-index-section {
     background-image: url("../img/aniversario-80-marca-azul.svg?v=3");
     background-repeat: no-repeat;
     background-size: clamp(300px, 52vw, 820px) auto;
