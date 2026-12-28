@@ -203,10 +203,7 @@ fs.writeFileSync('blog.html', `${head({
         organization,
         { '@type': 'Blog', '@id': `${siteUrl}/blog.html#blog`, name: 'Central News', url: `${siteUrl}/blog.html`, inLanguage: 'es-MX', publisher: { '@id': organization['@id'] }, blogPost: sorted.map((post) => ({ '@type': 'BlogPosting', headline: post.title, url: `${siteUrl}/blog/${post.slug}.html`, datePublished: isoDate(post.date) })) },
         breadcrumbs([['Inicio', `${siteUrl}/`], ['Blog', `${siteUrl}/blog.html`]])
-    ] },
-    extra: `
-    <link rel="stylesheet" href="./css/aniversario.css?v=20261228e">
-    <script src="./js/aniversario.js?v=20261228e" defer></script>`
+    ] }
 })}
 <body class="blog-page">${header('', false)}
     <main>
