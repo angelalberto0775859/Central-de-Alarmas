@@ -1,0 +1,121 @@
+/* ═══ 80 ANIVERSARIO ═══
+   Marca de agua en los fondos + popup (js/aniversario.js).
+   Para retirarlo: quitar este CSS y el JS de index, empresa, empleos y blog.
+   La opacidad de la marca se cambia en img/aniversario-80-marca-azul.svg (fill-opacity). */
+
+/* ─── Marca de agua: solo algunas secciones de fondo blanco ─── */
+main > section#clientes,
+main > section#nosotros,
+main > section.services-empresa,
+main > section.careers-about-section,
+main > section.blog-intro-section {
+    background-image: url("../img/aniversario-80-marca-azul.svg?v=3");
+    background-repeat: no-repeat;
+    background-size: clamp(300px, 52vw, 820px) auto;
+    background-position: right -6vw top 2.5rem;
+}
+main > section#nosotros { background-position: left -6vw bottom 2.5rem; }
+
+/* ─── Popup ─── */
+.aniv {
+    position: fixed;
+    inset: 0;
+    margin: auto;
+    width: min(560px, calc(100vw - 2rem));
+    height: fit-content;
+    max-height: calc(100dvh - 2rem);
+    overflow: hidden auto;
+    border: 0;
+    border-radius: var(--radius-lg, 16px);
+    padding: 3rem 2.25rem 2.25rem;
+    color: #fff;
+    text-align: center;
+    background: #1a365a;
+    box-shadow: 0 30px 90px rgba(3, 12, 32, 0.55);
+}
+.aniv::backdrop { background: rgba(4, 14, 36, 0.72); }
+.aniv[open] { animation: aniv-in 0.5s cubic-bezier(0.16, 1, 0.3, 1); }
+.aniv[open]::backdrop { animation: aniv-fade 0.3s ease; }
+
+.aniv-logo { display: block; width: min(400px, 100%); height: auto; margin: 0 auto 1.75rem; }
+
+.aniv-years {
+    display: flex;
+    align-items: center;
+    gap: 0.9rem;
+    max-width: 330px;
+    margin: 0 auto 1.5rem;
+    color: var(--accent-yellow, #f6eb17);
+    font-weight: 800;
+    font-variant-numeric: tabular-nums;
+}
+.aniv-line {
+    flex: 1;
+    height: 2px;
+    background: currentColor;
+    transform-origin: left;
+}
+.aniv[open] .aniv-line { animation: aniv-line 1.6s 0.25s cubic-bezier(0.3, 0, 0.2, 1) backwards; }
+
+.aniv h2 {
+    font-size: clamp(1.5rem, 5vw, 2rem);
+    line-height: 1.2;
+    letter-spacing: -0.02em;
+    text-wrap: balance;
+    margin-bottom: 0.75rem;
+}
+.aniv p {
+    max-width: 42ch;
+    margin: 0 auto 1.75rem;
+    color: rgba(255, 255, 255, 0.85);
+    line-height: 1.6;
+}
+.aniv-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.75rem; }
+.aniv-btn {
+    min-height: 46px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.7rem 1.4rem;
+    border: 1px solid transparent;
+    border-radius: var(--radius-sm, 8px);
+    font: inherit;
+    font-weight: 700;
+    text-decoration: none;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+.aniv-btn.main { background: var(--accent-yellow, #f6eb17); color: #063970; }
+.aniv-btn.main:hover { background: #fff; }
+.aniv-btn.alt { background: transparent; border-color: rgba(255, 255, 255, 0.4); color: #fff; }
+.aniv-btn.alt:hover { background: rgba(255, 255, 255, 0.12); }
+
+.aniv-close {
+    position: absolute;
+    top: 0.6rem;
+    right: 0.6rem;
+    width: 44px;
+    height: 44px;
+    display: grid;
+    place-items: center;
+    border: 0;
+    border-radius: 50%;
+    background: transparent;
+    color: #fff;
+    cursor: pointer;
+}
+.aniv-close:hover { background: rgba(255, 255, 255, 0.14); }
+.aniv:focus { outline: none; }
+.aniv :focus-visible { outline: 3px solid var(--accent-yellow, #f6eb17); outline-offset: 3px; }
+
+@keyframes aniv-in { from { opacity: 0; transform: translateY(24px) scale(0.97); } }
+@keyframes aniv-fade { from { opacity: 0; } }
+@keyframes aniv-line { from { transform: scaleX(0); } }
+
+@media (max-width: 480px) {
+    .aniv { padding: 3.25rem 1.25rem 1.5rem; }
+    .aniv-btn { width: 100%; }
+}
+@media (prefers-reduced-motion: reduce) {
+    .aniv[open], .aniv[open]::backdrop, .aniv[open] .aniv-line { animation: none; }
+}

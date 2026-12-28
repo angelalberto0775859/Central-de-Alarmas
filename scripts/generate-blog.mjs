@@ -141,6 +141,8 @@ const blogHtml = `<!DOCTYPE html>
     <link rel="preconnect" href="https://unpkg.com" crossorigin>
     <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
     <link rel="stylesheet" href="./css/styles.css?v=logo80-20261228" />
+    <link rel="stylesheet" href="./css/aniversario.css?v=20261228c">
+    <script src="./js/aniversario.js?v=20261228" defer></script>
 </head>
 <body class="blog-page">
     <header id="main-header">
